@@ -1664,6 +1664,7 @@ function shortLetter(x){
  const z=did?glassScene(x):null
  const [title,detail,q]=personalMoment(x)
  return '<section class="letter17"><small>留给自己的一页</small><h2>'+esc(title)+'</h2><p>'+esc(detail)+'</p>'+
+ (firstReview(x)?'<div class="pair17">'+(x.custom?'<b>我的原话 · 不进图</b><p>'+esc(x.sent)+'</p>':'')+'<b>换我收到，当时我猜</b><p>'+esc(x.read)+'</p>'+(x.echo?'<b>换回小禾，那一刻我想</b><p>'+esc(x.echo)+'</p>':'')+'</div>':'')+
  (did?'<div class="pair17"><b>我给出去的</b><p>'+esc(z.quote)+'</p><b>换我收到，我想回</b><p>'+esc(z.options[x.glassReply][0])+'</p></div>':'')+
  (myMeaning(x)?slip('我自己选的解释',myMeaning(x)):'')+
  readingCard(x)+btn('noteOpen',icon('pen',17)+'试写一句，换到对面读','outline openNote18')+'</section>' +pocketReturn(x)
@@ -1897,9 +1898,39 @@ function latePair(x){
 }
 // The report is anchored in two or more actions. Each reading is a choice;
 // removing or rejecting it leaves no inferred motive in the exported letter.
+// A skipped rehearsal still has two real choices: what was sent and what was
+// guessed. Never treat either the guess or the resulting call as proof of intent.
+const firstReview=x=>x.glassReply<0&&!afterTalk(x)&&!!x.read
+function firstReflection(x,set){
+ const i=first.indexOf(x.sent),w=wish.indexOf(x.hope)
+ const connected=x.action==='call'&&x.wait&&x.pick==='accept'
+ const msg=x.custom?'你写了一条消息，原文只留在本页。':x.sent?'你发了「'+x.sent+'」':'那晚，你没有回消息。'
+ const proof=msg+(x.hope?'你给自己留的是「'+x.hope+'」':'')
+ const entry=(title,q,a,b)=>set(title,proof,q,a,b)
+ if(!x.sent)return entry('聊天框里没有的那句话',x.wait?'你没回，手机却还放在手边。换到另一边，有什么办法知道你还在等？':'你没回，也调了勿扰。假如明早醒来有一条消息，你想读到什么？','我想让这段安静留给自己。','我也想知道，对方有没有想起我。')
+ if(x.custom)return entry('再读自己写的那一句',x.hope&&w!==4?'把心里那句遮住，只读你发的。你最想让对方懂的，落在哪几个字上？':'如果对方只回一句「好」，你知道他答应了什么吗？','这句话里，有我想让对方听见的。','有一部分，我想留到下次再说。')
+ if(w===0){
+  if(i===0)return entry('没说想等，后来呢？',connected?'那晚电话真的来了。如果你只听见「你忙吧」，你从哪里知道对方还想等两分钟？':'「你忙吧」给了对方继续忙的余地。还想聊的那两分钟，你愿意让他知道吗？','我想让他知道，我还愿意等。','我想看看，没开口要的电话会不会来。')
+  if(i===1)return entry('开口要来的电话，也算吗？',connected?'你开口要了这通电话，他也打来了。如果你没问，他还会打来吗？这一次，还看不出来。你更在意哪一件事？':'你说了想听声音，没说两分钟也好。要是对方只有这两分钟，你希望他怎么回？','我说想他，他愿意回应就很珍贵。','我也想有一次，没开口就被想起。')
+  if(i===2)return entry('想聊两分钟，也说了先不聊','如果对方认真照着「先不聊了」去做，你希望他把那句「有点失落」放在哪里？','今晚先到这里，我想保留这句话。','我还想听他问一句，怎么了。')
+ }
+ if(i===0)return entry('说完「你忙吧」',w===1?'你也想歇了。只看「你忙吧」，对方能知道你也需要这个晚上吗？':'如果对方只回「好」，你最希望他听懂了哪一层意思？','我想让他放心去忙。','我也想听他问问我这边怎么样。')
+ if(i===1)return entry('一通电话，什么时候来？',w===1?'你问他忙完能不能打来，也想歇了。过了几点，你更愿意明天再聊？':'你告诉他想听声音。要是散会时已经很晚，响起的电话和一条留言，你更想收到哪一个？','晚一点，我也想听到他的声音。','我想留点余地，到时再问我。')
+ return entry('说了失落，也说了先不聊','你提了失落，也说今晚先不聊。如果下一条是「好，早点睡」，你听见对方接住了哪半句？','能让我安静一下，我会松口气。','我也想知道，他听见我的失落了。')
+}
+function firstFollow(x){
+ const n=x.reading18
+ if(n===2)return '如果只能多写半句，你愿意把哪一半也放进消息里？'
+ if(!x.sent)return n===0?'你想留给自己的这段时间，到什么时候为止？':'你想收到一个问号，还是一句不用回的晚安？'
+ if(x.custom)return n===0?'把原话再读一遍。哪几个字你想原样留下？':'如果对方接着问，哪一部分你愿意现在说？'
+ if(x.hope===wish[0]&&x.sent===first[0])return n===0?'愿意等到几点，只有你知道。你想把这个时间告诉他吗？':'假如他真的没打来，你还想先问清哪件事？'
+ if(x.hope===wish[0]&&x.sent===first[1])return n===0?'他回应你的时候，哪个细节最让你觉得自己被惦记了？':'你想听的那句「想你了」，放在你开口之前和之后，差别在哪里？'
+ return n===0?'如果只保留原话里的几个字，你想留下哪几个？':'要是能再补半句，你希望对方先听见什么？'
+}
 function personalMoment(x){
  const [a,b,c,d,e,f,g,h,i]=x.week
  const set=(title,body,q,left,right)=>[title,body,q,[left,right,'两种感受都有。','都不贴切，先不下结论。']]
+ if(firstReview(x))return firstReflection(x,set)
  if(afterTalk(x)){
   const key=lastTopic(x),story=lateStory(x)
   const evidence='周五你说「'+story.line+'」阿时回「'+lateReply(x).reply+'」'
@@ -1959,6 +1990,7 @@ function ownDiscovery(x){
  const n=x.reading18
  if(n<0)return ''
  if(n===3)return '这几种说法都没说中。这次先把问题留着。'
+ if(firstReview(x))return firstFollow(x)
  if(afterTalk(x)&&lastTopic(x)==='alarm'&&x.lateSide===0){
   const both=reminderTurn(x)&&x.glassReply===0&&chosenPane(x)==='friday'
   if(n===1&&both)return '设提醒时，你想问「这还不算用心吗？」等电话时，你又想被自然地想起。下午三点的想念和九点二十五的提醒，你想怎么把它们放在同一句话里？'
