@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#174944"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:; form-action 'none'; base-uri 'none'"><link rel="icon" href="data:,"><title>星期天不说拜拜 · 四集换位故事</title><style>
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#174944"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:; form-action 'none'; base-uri 'none'"><link rel="icon" href="data:,"><title>星期天不说拜拜 · 你是阿时</title><style>
 *{box-sizing:border-box}html{background:#e9e5db;color:#1f3147;-webkit-text-size-adjust:100%;font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
 body{margin:0 auto;max-width:620px;background:#fffbf2;min-height:100vh;--edge:clamp(19px,5.6vw,40px);box-shadow:0 0 55px #2a302c12}
 header{background:#1c4245;color:#fff5d8;padding:16px var(--edge) 15px;display:flex;align-items:center;justify-content:space-between;font-weight:650;font-size:17px;letter-spacing:1px}
@@ -33,7 +33,7 @@ html{background:#e6e5df;color:var(--navy);-webkit-tap-highlight-color:transparen
 body{max-width:545px;min-height:100svh;--edge:clamp(17px,5.25vw,29px);background:#fffbf3}
 body>header{position:sticky;top:0;z-index:5;display:flex;gap:10px;align-items:center;min-height:54px;padding:calc(5px + env(safe-area-inset-top)) var(--edge) 5px;letter-spacing:.4px;background:#174944;color:#ffedc9}
 header b{font-size:16px}.mini{font-size:12px;color:#fcd493}
-.track{display:grid;width:94px;gap:6px;justify-items:center;font-size:13px;transform:translateX(-10px)}
+.track{display:grid;width:130px;gap:6px;justify-items:center;font-size:13px;transform:translateX(-10px)}
 .rail{width:100%;display:flex;gap:4px}.rail u{width:25%;height:3px;border-radius:3px;background:#ffffff42}.rail .lit{background:#ffce89}
 main{padding:0 var(--edge) calc(36px + env(safe-area-inset-bottom));outline:none;display:flow-root}
 button,summary{font:inherit;cursor:pointer;touch-action:manipulation}
@@ -72,15 +72,15 @@ body.game:not(.report) .line{animation:linein .24s var(--delay) ease-out backwar
 .write summary,.revise summary{font-size:15px;color:var(--green);text-align:center;padding:15px 0;font-weight:600;line-height:1.65}
 textarea{padding:12px;width:100%;font:16px/1.56 system-ui;min-height:84px;background:#fffdf6;border:1px solid #b7b9a6;color:var(--navy);border-radius:12px;resize:vertical}
 .write small{font-size:12px;margin:8px 0 16px}
-.game:is(.open,.echo){background:#1a2e48;color:#fff8e8}
-body:is(.open,.echo)>header{background:#1a2e48;color:#fce2af}
-:is(.open,.echo) :is(h2,h3,.stamp,.aside small,.write summary){color:#ffdc99}
-:is(.open,.echo) :is(.line,.stageText,.aside,.write small){color:#fff6e0}
-:is(.open,.echo) .he b{color:#ffad82}:is(.open,.echo) .shi b{color:#8fddcd}
-:is(.open,.echo) .aside{border-color:#efa870;margin:11px 0}
-:is(.open,.echo) p{margin:10px 0;font-size:16px}
-:is(.open,.echo) .go{color:var(--navy);background:#ffdd9e}
-:is(.open,.echo) .pick{padding-block:11px}
+.game:is(.open,.booking){background:#1a2e48;color:#fff8e8}
+body:is(.open,.booking)>header{background:#1a2e48;color:#fce2af}
+:is(.open,.booking) :is(h2,h3,.stamp,.aside small,.write summary){color:#ffdc99}
+:is(.open,.booking) :is(.line,.stageText,.aside,.write small){color:#fff6e0}
+:is(.open,.booking) .he b{color:#ffad82}:is(.open,.booking) .shi b{color:#8fddcd}
+:is(.open,.booking) .aside{border-color:#efa870;margin:11px 0}
+:is(.open,.booking) p{margin:10px 0;font-size:16px}
+:is(.open,.booking) .go{color:var(--navy);background:#ffdd9e}
+:is(.open,.booking) .pick{padding-block:11px}
 .photo{border:8px solid white;background:white;border-radius:4px;box-shadow:0 4px 12px #594b3d21;transform:rotate(-1deg);margin:23px 5px;text-align:right}.photo .art{border-radius:2px;box-shadow:none}.photo span{display:block;font-size:12px;padding:8px 6px 0;color:#544536}
 .reflection,.personal{padding:17px;border-radius:15px;background:#f6ecda;margin:20px 0}
 .feel{background:#fffdf9;border:1px solid #e3d6bf;border-radius:12px;padding:12px 14px;text-align:left;margin:8px 0}
@@ -106,9 +106,9 @@ dialog h2{font-size:19px}dialog::backdrop{background:#0c203caa}
 @media(max-height:735px),(max-width:360px){
  body>header{min-height:45px;padding-block:calc(2px + env(safe-area-inset-top)) 2px}
  .heading{padding:13px 0}.heading span{font-size:12px}
- .open .film,.echo .film{max-height:141px}.film svg{max-height:145px}
- .game:is(.open,.echo) :is(p,.aside){font-size:15px;margin:7px 0;line-height:1.55}
- .game:is(.open,.echo) h2{margin:9px 0}.pick{font-size:15px}.choose{margin-top:13px}
+ .open .film,.booking .film{max-height:141px}.film svg{max-height:145px}
+ .game:is(.open,.booking) :is(p,.aside){font-size:15px;margin:7px 0;line-height:1.55}
+ .game:is(.open,.booking) h2{margin:9px 0}.pick{font-size:15px}.choose{margin-top:13px}
  .start .stageText,.start .line{margin:10px 0;line-height:1.62;font-size:16px}
  .go{font-size:15px;padding:12px 13px}
 }
@@ -121,6 +121,8 @@ dialog h2{font-size:19px}dialog::backdrop{background:#0c203caa}
 @keyframes enlarge{from{transform:translateX(0) scale(1)}}
 .personal p.respond{font-size:15px;color:#526556;font-weight:400}
 @media(prefers-reduced-motion:reduce){.zoom .glass svg{animation:none}}
+
+.track span{white-space:nowrap;color:inherit;letter-spacing:.8px}.booking .line{margin:18px 0}.booking .stageText{margin:16px 0}.game:not(.report) .shi b{letter-spacing:0}.game .line{grid-template-columns:2.8em minmax(0,1fr)}
 </style></head><body>
  <template id="img0"><svg viewBox="0 0 360 138" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="360" height="138" rx="0" fill="#283f68" stroke="none" stroke-width="1"/><rect x="0" y="44" width="360" height="67" rx="0" fill="#58567f" stroke="none" stroke-width="1"/><rect x="0" y="72" width="360" height="35" rx="0" fill="#dc8c81" stroke="none" stroke-width="1"/><ellipse cx="203" cy="34" rx="19" ry="19" fill="#ffdf9d" stroke="none" stroke-width="1"/><ellipse cx="196" cy="27" rx="16" ry="16" fill="#283f68" stroke="none" stroke-width="1"/><g transform="translate(63 8) rotate(0) scale(0.78)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffe8aa" stroke="none" stroke-width="1"/></g><g transform="translate(104 39) rotate(0) scale(0.78)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffe8aa" stroke="none" stroke-width="1"/></g><g transform="translate(145 38) rotate(0) scale(0.78)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffe8aa" stroke="none" stroke-width="1"/></g><g transform="translate(186 37) rotate(0) scale(0.78)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffe8aa" stroke="none" stroke-width="1"/></g><g transform="translate(227 36) rotate(0) scale(0.78)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffe8aa" stroke="none" stroke-width="1"/></g><g transform="translate(268 35) rotate(0) scale(0.78)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffe8aa" stroke="none" stroke-width="1"/></g><g transform="translate(309 34) rotate(0) scale(0.78)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffe8aa" stroke="none" stroke-width="1"/></g><g transform="translate(0 42) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/></g><g transform="translate(32 65) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/></g><g transform="translate(64 45) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/></g><g transform="translate(96 68) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/></g><g transform="translate(128 48) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/></g><g transform="translate(160 71) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/></g><g transform="translate(192 51) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/></g><g transform="translate(224 74) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/></g><g transform="translate(256 54) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/></g><g transform="translate(288 77) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/></g><g transform="translate(320 57) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/></g><g transform="translate(352 80) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/></g><rect x="0" y="108" width="360" height="30" rx="0" fill="#b77658" stroke="none" stroke-width="1"/><rect x="0" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="21" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="42" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="63" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="84" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="105" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="126" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="147" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="168" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="189" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="210" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="231" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="252" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="273" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="294" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="315" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="336" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="357" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="0" y="76" width="360" height="4" rx="1" fill="#243351" stroke="none" stroke-width="1"/><g transform="translate(138 105) rotate(0) scale(1.15)" ><path d="M-11 16l4 -19h17l4 19M-8 -3l-4 -19" fill="none" stroke="#26344d" stroke-width="3"/><rect x="-12" y="-4" width="24" height="5" rx="2" fill="#ffba70" stroke="#26344d" stroke-width="1.4"/><rect x="-16" y="-24" width="8" height="19" rx="3" fill="#f39c7d" stroke="#26344d" stroke-width="1.6"/></g><g transform="translate(223 105) rotate(0) scale(1.15)" ><g transform="scale(-1 1)" ><path d="M-11 16l4 -19h17l4 19M-8 -3l-4 -19" fill="none" stroke="#26344d" stroke-width="3"/><rect x="-12" y="-4" width="24" height="5" rx="2" fill="#ffba70" stroke="#26344d" stroke-width="1.4"/><rect x="-16" y="-24" width="8" height="19" rx="3" fill="#f39c7d" stroke="#26344d" stroke-width="1.6"/></g></g><rect x="178" y="91" width="5" height="34" rx="1" fill="#26344d" stroke="none" stroke-width="1"/><rect x="155" y="88" width="51" height="6" rx="3" fill="#f6bf79" stroke="#26344d" stroke-width="1.7"/><rect x="0" y="0" width="20" height="138" rx="0" fill="#26344d" stroke="none" stroke-width="1"/><rect x="339" y="0" width="21" height="138" rx="0" fill="#26344d" stroke="none" stroke-width="1"/><path d="M35 0v138M324 0v138" fill="none" stroke="#26344d" stroke-width="4.5"/><path d="M0 0H100Q88 65 46 88Q64 104 77 138H0Z" fill="#e39078" stroke="#26344d" stroke-width="1.8"/><path d="M360 0H266Q286 70 319 88Q301 104 292 138H360Z" fill="#e39078" stroke="#26344d" stroke-width="1.8"/><path d="M72 0Q69 60 33 85M287 0Q296 56 334 85M19 88h29M318 88h25" fill="none" stroke="#ffd699" stroke-width="3"/><g transform="translate(169 35) rotate(0) scale(0.88)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffdf93" stroke="none" stroke-width="1"/></g><g transform="translate(234 40) rotate(0) scale(0.7)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffdf93" stroke="none" stroke-width="1"/></g></svg></template><template id="img1"><svg viewBox="0 0 360 138" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="360" height="138" rx="0" fill="#ebae85" stroke="none" stroke-width="1"/><rect x="122" y="-3" width="132" height="153" rx="2" fill="#ffd799" stroke="#26344d" stroke-width="3"/><rect x="130" y="2" width="117" height="146" rx="0" fill="#3e536e" stroke="none" stroke-width="1"/><rect x="11" y="8" width="90" height="62" rx="0" fill="#844d3f" stroke="#26344d" stroke-width="1.2"/><rect x="16" y="13" width="80" height="52" rx="0" fill="#f8d694" stroke="none" stroke-width="1"/><ellipse cx="78" cy="30" rx="11" ry="11" fill="#f08156" stroke="none" stroke-width="1"/><path d="M16 52L39 32L65 56L82 47L96 61V65H16Z" fill="#609489" stroke="none" stroke-width="1"/><rect x="270" y="77" width="90" height="78" rx="2" fill="#a66142" stroke="#26344d" stroke-width="1.5"/><rect x="280" y="86" width="78" height="34" rx="2" fill="#d69066" stroke="#26344d" stroke-width="1.5"/><ellipse cx="316" cy="100" rx="3" ry="3" fill="#ffe8a7" stroke="none" stroke-width="1"/><rect x="295" y="28" width="28" height="47" rx="2" fill="#fae6c8" stroke="#26344d" stroke-width="1.6"/><path d="M286 57Q279 29 293 17H326Q341 33 332 57Z" fill="#ffca78" stroke="#26344d" stroke-width="1.5"/><g transform="translate(202 76) rotate(0) scale(1.03)" ><g transform="scale(-1 1)" ><path d="M-50 96Q-49 28 -21 26L21 26Q44 31 51 96Z" fill="#62a59f" stroke="#26344d" stroke-width="2"/><path d="M-30 33L-21 29L19 30L28 36Q11 61 0 43Q-9 59 -30 33Z" fill="#fff0cf" stroke="#26344d" stroke-width="1.5"/><ellipse cx="0" cy="57" rx="2" ry="2" fill="#fff0cf" stroke="none" stroke-width="1"/><ellipse cx="0" cy="69" rx="2" ry="2" fill="#fff0cf" stroke="none" stroke-width="1"/><path d="M-31 44Q-38 51 -40 67" fill="none" stroke="#8ecfc2" stroke-width="3"/><g transform="translate(0 0) rotate(-11) scale(1)" ><path d="M-46 1Q-49 -14 -46 -36Q-45 -43 -39 -40L-19 -27Q-9 -30 0 -29Q12 -30 20 -27L40 -40Q46 -44 47 -37Q49 -17 46 -2C60 30 27 41 0 40C-32 41 -59 29 -46 1Z" fill="#95bdca" stroke="#26344d" stroke-width="2.25"/><path d="M-40 -31L-26 -23Q-34 -20 -40 -13Z" fill="#f69280" stroke="none" stroke-width="1"/><path d="M-44 -27L-43 -36L-22 -24" fill="none" stroke="#cce5dc" stroke-width="2.7"/><path d="M-47 5Q-36 3 -35 6Q-35 9 -47 10M-46 14Q-35 11 -34 14Q-34 16 -44 19" fill="#567f9b" stroke="none" stroke-width="1"/><g transform="scale(-1 1)" ><path d="M-40 -31L-26 -23Q-34 -20 -40 -13Z" fill="#f69280" stroke="none" stroke-width="1"/><path d="M-44 -27L-43 -36L-22 -24" fill="none" stroke="#cce5dc" stroke-width="2.7"/><path d="M-47 5Q-36 3 -35 6Q-35 9 -47 10M-46 14Q-35 11 -34 14Q-34 16 -44 19" fill="#567f9b" stroke="none" stroke-width="1"/></g><path d="M-4 -28Q0 -4 4 -28M-14 -26Q-9 -8 -8 -27M8 -27Q9 -8 14 -26" fill="#567f9b" stroke="none" stroke-width="1"/><path d="M-47 16Q-38 32 -6 33Q36 35 47 14Q42 39 -1 39Q-40 38 -47 16" fill="#709cae" stroke="none" stroke-width="1"/><path d="M-31 27C-29 17 -12 19 -7 6Q0 -6 7 6C12 19 27 17 31 27Q22 38 0 38Q-22 38 -31 27Z" fill="#fff0cf" stroke="none" stroke-width="1"/><ellipse cx="29" cy="15" rx="7.4" ry="3.5" fill="#f19580" stroke="none" stroke-width="1"/><path d="M26 13l-1 3m5 -3l-1 3" fill="none" stroke="#ffba97" stroke-width="1.1"/><g transform="scale(-1 1)" ><ellipse cx="29" cy="15" rx="7.4" ry="3.5" fill="#f19580" stroke="none" stroke-width="1"/><path d="M26 13l-1 3m5 -3l-1 3" fill="none" stroke="#ffba97" stroke-width="1.1"/></g><g transform="translate(0 0)" ><path d="M-23 7q5 -8 10 0" fill="none" stroke="#26344d" stroke-width="3.2"/><path d="M13 7q5 -8 10 0" fill="none" stroke="#26344d" stroke-width="3.2"/><path d="M-5 19Q0 33 5 19Z" fill="#df7061" stroke="#26344d" stroke-width="1.55"/><path d="M-3.5 13Q0 12 3.5 13L0 16Z" fill="#26344d" stroke="#26344d" stroke-width="1.4"/><path d="M-7 18Q-3 23 0 16Q3 23 7 18" fill="none" stroke="#26344d" stroke-width="1.9"/></g><path d="M37 15l15 -1M36 19l14 4" fill="none" stroke="#26344d" stroke-width="1.5"/><g transform="scale(-1 1)" ><path d="M37 15l15 -1M36 19l14 4" fill="none" stroke="#26344d" stroke-width="1.5"/></g></g><path d="M-38 72Q-32 50 -18 54Q-7 59 -14 69Q-23 80 -38 72Z" fill="#95bdca" stroke="#26344d" stroke-width="2"/><path d="M-23 55l-1 4m6 -3l-1 4" fill="none" stroke="#26344d" stroke-width="1.3"/><g transform="scale(-1 1)" ><path d="M-38 72Q-32 50 -18 54Q-7 59 -14 69Q-23 80 -38 72Z" fill="#95bdca" stroke="#26344d" stroke-width="2"/><path d="M-23 55l-1 4m6 -3l-1 4" fill="none" stroke="#26344d" stroke-width="1.3"/></g></g></g><path d="M127 0L172 0V138H127Z" fill="#ba7153" stroke="#26344d" stroke-width="2"/><rect x="133" y="6" width="32" height="57" rx="2" fill="#e09565" stroke="#874933" stroke-width="1.6"/><ellipse cx="159" cy="90" rx="6" ry="6" fill="#f9ce83" stroke="#26344d" stroke-width="2"/><rect x="4" y="100" width="78" height="41" rx="1" fill="#d79467" stroke="#26344d" stroke-width="1.3"/><rect x="24" y="89" width="83" height="51" rx="1" fill="#f0bd83" stroke="#26344d" stroke-width="1.3"/><rect x="58" y="89" width="16" height="26" rx="0" fill="#ffe4be" stroke="none" stroke-width="1"/><g transform="translate(260 27) rotate(0) scale(1.4)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#fff6c9" stroke="none" stroke-width="1"/></g><g transform="translate(112 72) rotate(0) scale(1)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#fffae8" stroke="none" stroke-width="1"/></g></svg></template><template id="img2"><svg viewBox="0 0 360 138" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="360" height="138" rx="0" fill="#ea9b6d" stroke="none" stroke-width="1"/><rect x="58" y="0" width="231" height="138" rx="0" fill="#b2d9c6" stroke="none" stroke-width="1"/><rect x="49" y="8" width="251" height="9" rx="4" fill="#f9e4bf" stroke="#26344d" stroke-width="1.3"/><rect x="103" y="75" width="105" height="90" rx="15" fill="#914d49" stroke="#26344d" stroke-width="2"/><path d="M116 84h79" fill="none" stroke="#cb7870" stroke-width="3"/><g transform="translate(156 72) rotate(0) scale(1.27)" ><path d="M-50 96Q-49 28 -21 26L21 26Q44 31 51 96Z" fill="#ed7961" stroke="#26344d" stroke-width="2"/><path d="M-30 33L-21 29L19 30L28 36Q11 61 0 43Q-9 59 -30 33Z" fill="#fff0cf" stroke="#26344d" stroke-width="1.5"/><ellipse cx="0" cy="57" rx="2" ry="2" fill="#fff0cf" stroke="none" stroke-width="1"/><ellipse cx="0" cy="69" rx="2" ry="2" fill="#fff0cf" stroke="none" stroke-width="1"/><path d="M-31 44Q-38 51 -40 67" fill="none" stroke="#ffac86" stroke-width="3"/><g transform="translate(0 0) rotate(-9) scale(1)" ><path d="M-46 1Q-49 -14 -46 -36Q-45 -43 -39 -40L-19 -27Q-9 -30 0 -29Q12 -30 20 -27L40 -40Q46 -44 47 -37Q49 -17 46 -2C60 30 27 41 0 40C-32 41 -59 29 -46 1Z" fill="#ffaf61" stroke="#26344d" stroke-width="2.25"/><path d="M-40 -31L-26 -23Q-34 -20 -40 -13Z" fill="#f69280" stroke="none" stroke-width="1"/><path d="M-44 -27L-43 -36L-22 -24" fill="none" stroke="#ffcd82" stroke-width="2.7"/><path d="M-47 5Q-36 3 -35 6Q-35 9 -47 10M-46 14Q-35 11 -34 14Q-34 16 -44 19" fill="#df7246" stroke="none" stroke-width="1"/><g transform="scale(-1 1)" ><path d="M-40 -31L-26 -23Q-34 -20 -40 -13Z" fill="#f69280" stroke="none" stroke-width="1"/><path d="M-44 -27L-43 -36L-22 -24" fill="none" stroke="#ffcd82" stroke-width="2.7"/><path d="M-47 5Q-36 3 -35 6Q-35 9 -47 10M-46 14Q-35 11 -34 14Q-34 16 -44 19" fill="#df7246" stroke="none" stroke-width="1"/></g><path d="M-4 -28Q0 -4 4 -28M-14 -26Q-9 -8 -8 -27M8 -27Q9 -8 14 -26" fill="#df7246" stroke="none" stroke-width="1"/><path d="M-47 16Q-38 32 -6 33Q36 35 47 14Q42 39 -1 39Q-40 38 -47 16" fill="#ed8c47" stroke="none" stroke-width="1"/><path d="M-31 27C-29 17 -12 19 -7 6Q0 -6 7 6C12 19 27 17 31 27Q22 38 0 38Q-22 38 -31 27Z" fill="#fff0cf" stroke="none" stroke-width="1"/><ellipse cx="29" cy="15" rx="7.4" ry="3.5" fill="#f88067" stroke="none" stroke-width="1"/><path d="M26 13l-1 3m5 -3l-1 3" fill="none" stroke="#ffba97" stroke-width="1.1"/><g transform="scale(-1 1)" ><ellipse cx="29" cy="15" rx="7.4" ry="3.5" fill="#f88067" stroke="none" stroke-width="1"/><path d="M26 13l-1 3m5 -3l-1 3" fill="none" stroke="#ffba97" stroke-width="1.1"/></g><g transform="translate(0 0)" ><path d="M-23 7q5 -8 10 0" fill="none" stroke="#26344d" stroke-width="3.2"/><path d="M13 7q5 -8 10 0" fill="none" stroke="#26344d" stroke-width="3.2"/><path d="M-5 19Q0 33 5 19Z" fill="#df7061" stroke="#26344d" stroke-width="1.55"/><path d="M-3.5 13Q0 12 3.5 13L0 16Z" fill="#26344d" stroke="#26344d" stroke-width="1.4"/><path d="M-7 18Q-3 23 0 16Q3 23 7 18" fill="none" stroke="#26344d" stroke-width="1.9"/></g><path d="M37 15l15 -1M36 19l14 4" fill="none" stroke="#26344d" stroke-width="1.5"/><g transform="scale(-1 1)" ><path d="M37 15l15 -1M36 19l14 4" fill="none" stroke="#26344d" stroke-width="1.5"/></g></g><g transform="translate(29 48) rotate(13) scale(1)" ><rect x="-13" y="-22" width="26" height="45" rx="5" fill="#7ed6c5" stroke="#26344d" stroke-width="2.1"/><rect x="-10" y="-19" width="8" height="12" rx="3" fill="#26344d" stroke="none" stroke-width="1"/><ellipse cx="-6" cy="-16" rx="1.7" ry="1.7" fill="#90a5bf" stroke="none" stroke-width="1"/><ellipse cx="-6" cy="-10" rx="1.7" ry="1.7" fill="#90a5bf" stroke="none" stroke-width="1"/><g transform="translate(1 4) rotate(0) scale(1.2)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#fff0cf" stroke="none" stroke-width="1"/></g><path d="M10 -16v25" fill="none" stroke="#fff7ce" stroke-width="1.25"/></g><g transform="translate(46 -3) rotate(9) scale(0.89)" ><path d="M-38 72Q-32 50 -18 54Q-7 59 -14 69Q-23 80 -38 72Z" fill="#ffaf61" stroke="#26344d" stroke-width="2"/><path d="M-23 55l-1 4m6 -3l-1 4" fill="none" stroke="#26344d" stroke-width="1.3"/></g><g transform="translate(60 -5) rotate(-4) scale(0.85)" ><path d="M-38 72Q-32 50 -18 54Q-7 59 -14 69Q-23 80 -38 72Z" fill="#ffaf61" stroke="#26344d" stroke-width="2"/><path d="M-23 55l-1 4m6 -3l-1 4" fill="none" stroke="#26344d" stroke-width="1.3"/></g></g><path d="M12 119Q23 88 34 75M24 119l21 -41" fill="none" stroke="#26344d" stroke-width="2"/><g transform="translate(39 51) rotate(-9) scale(1.16)" ><path d="M-25 -9L-10 -23H14L28 -8L27 12L12 24H-13L-26 9Z" fill="#ffedbd" stroke="#26344d" stroke-width="2"/><path d="M-25 -9L-8 -5L-10 -23M27 12L10 4L12 24M-13 24L-8 6L-26 9M14 -23L9 -3L28 -8" fill="#f5c98a" stroke="none" stroke-width="1"/><ellipse cx="0" cy="0" rx="10" ry="10" fill="#fffbe3" stroke="none" stroke-width="1"/></g><rect x="0" y="116" width="83" height="24" rx="4" fill="#97513a" stroke="#26344d" stroke-width="1.6"/><g transform="translate(38 106) rotate(0) scale(1.12)" ><rect x="-22" y="-14" width="44" height="26" rx="4" fill="#465973" stroke="#26344d" stroke-width="2"/><rect x="-7" y="-20" width="13" height="6" rx="1" fill="#333b52" stroke="none" stroke-width="1"/><rect x="11" y="-17" width="7" height="3" rx="1" fill="#26344d" stroke="none" stroke-width="1"/><ellipse cx="0" cy="-1" rx="11" ry="11" fill="#26344d" stroke="none" stroke-width="1"/><ellipse cx="0" cy="-1" rx="8" ry="8" fill="#cce5dc" stroke="none" stroke-width="1"/><ellipse cx="0" cy="-1" rx="6" ry="6" fill="#26344d" stroke="none" stroke-width="1"/><ellipse cx="-2" cy="-3" rx="2" ry="2" fill="#e5efdc" stroke="none" stroke-width="1"/><rect x="-18" y="-11" width="5" height="3" rx="1" fill="#fff2d7" stroke="none" stroke-width="1"/></g><g transform="translate(302 68) rotate(10) scale(1)" ><rect x="-33" y="-52" width="66" height="108" rx="1" fill="#fff3d8" stroke="#26344d" stroke-width="1.5"/><rect x="-28" y="-47" width="56" height="44" rx="0" fill="#a3d4da" stroke="none" stroke-width="1"/><g transform="translate(0 -25) rotate(0) scale(0.46)" ><path d="M-46 1Q-49 -14 -46 -36Q-45 -43 -39 -40L-19 -27Q-9 -30 0 -29Q12 -30 20 -27L40 -40Q46 -44 47 -37Q49 -17 46 -2C60 30 27 41 0 40C-32 41 -59 29 -46 1Z" fill="#95bdca" stroke="#26344d" stroke-width="2.25"/><path d="M-40 -31L-26 -23Q-34 -20 -40 -13Z" fill="#f69280" stroke="none" stroke-width="1"/><path d="M-44 -27L-43 -36L-22 -24" fill="none" stroke="#cce5dc" stroke-width="2.7"/><path d="M-47 5Q-36 3 -35 6Q-35 9 -47 10M-46 14Q-35 11 -34 14Q-34 16 -44 19" fill="#567f9b" stroke="none" stroke-width="1"/><g transform="scale(-1 1)" ><path d="M-40 -31L-26 -23Q-34 -20 -40 -13Z" fill="#f69280" stroke="none" stroke-width="1"/><path d="M-44 -27L-43 -36L-22 -24" fill="none" stroke="#cce5dc" stroke-width="2.7"/><path d="M-47 5Q-36 3 -35 6Q-35 9 -47 10M-46 14Q-35 11 -34 14Q-34 16 -44 19" fill="#567f9b" stroke="none" stroke-width="1"/></g><path d="M-4 -28Q0 -4 4 -28M-14 -26Q-9 -8 -8 -27M8 -27Q9 -8 14 -26" fill="#567f9b" stroke="none" stroke-width="1"/><path d="M-47 16Q-38 32 -6 33Q36 35 47 14Q42 39 -1 39Q-40 38 -47 16" fill="#709cae" stroke="none" stroke-width="1"/><path d="M-31 27C-29 17 -12 19 -7 6Q0 -6 7 6C12 19 27 17 31 27Q22 38 0 38Q-22 38 -31 27Z" fill="#fff0cf" stroke="none" stroke-width="1"/><ellipse cx="29" cy="15" rx="7.4" ry="3.5" fill="#f19580" stroke="none" stroke-width="1"/><path d="M26 13l-1 3m5 -3l-1 3" fill="none" stroke="#ffba97" stroke-width="1.1"/><g transform="scale(-1 1)" ><ellipse cx="29" cy="15" rx="7.4" ry="3.5" fill="#f19580" stroke="none" stroke-width="1"/><path d="M26 13l-1 3m5 -3l-1 3" fill="none" stroke="#ffba97" stroke-width="1.1"/></g><g transform="translate(4 0)" ><ellipse cx="-18" cy="5" rx="3.5" ry="5.2" fill="#26344d" stroke="none" stroke-width="1"/><ellipse cx="-18.7" cy="3.2" rx="1.15" ry="1.15" fill="#fff7de" stroke="none" stroke-width="1"/><ellipse cx="18" cy="5" rx="3.5" ry="5.2" fill="#26344d" stroke="none" stroke-width="1"/><ellipse cx="17.3" cy="3.2" rx="1.15" ry="1.15" fill="#fff7de" stroke="none" stroke-width="1"/><path d="M-3.5 13Q0 12 3.5 13L0 16Z" fill="#26344d" stroke="#26344d" stroke-width="1.4"/><path d="M-7 18Q-3 23 0 16Q3 23 7 18" fill="none" stroke="#26344d" stroke-width="1.9"/></g><path d="M37 15l15 -1M36 19l14 4" fill="none" stroke="#26344d" stroke-width="1.5"/><g transform="scale(-1 1)" ><path d="M37 15l15 -1M36 19l14 4" fill="none" stroke="#26344d" stroke-width="1.5"/></g></g><rect x="-28" y="2" width="56" height="44" rx="0" fill="#f9bc83" stroke="none" stroke-width="1"/><g transform="translate(0 23) rotate(0) scale(0.46)" ><path d="M-46 1Q-49 -14 -46 -36Q-45 -43 -39 -40L-19 -27Q-9 -30 0 -29Q12 -30 20 -27L40 -40Q46 -44 47 -37Q49 -17 46 -2C60 30 27 41 0 40C-32 41 -59 29 -46 1Z" fill="#ffaf61" stroke="#26344d" stroke-width="2.25"/><path d="M-40 -31L-26 -23Q-34 -20 -40 -13Z" fill="#f69280" stroke="none" stroke-width="1"/><path d="M-44 -27L-43 -36L-22 -24" fill="none" stroke="#ffcd82" stroke-width="2.7"/><path d="M-47 5Q-36 3 -35 6Q-35 9 -47 10M-46 14Q-35 11 -34 14Q-34 16 -44 19" fill="#df7246" stroke="none" stroke-width="1"/><g transform="scale(-1 1)" ><path d="M-40 -31L-26 -23Q-34 -20 -40 -13Z" fill="#f69280" stroke="none" stroke-width="1"/><path d="M-44 -27L-43 -36L-22 -24" fill="none" stroke="#ffcd82" stroke-width="2.7"/><path d="M-47 5Q-36 3 -35 6Q-35 9 -47 10M-46 14Q-35 11 -34 14Q-34 16 -44 19" fill="#df7246" stroke="none" stroke-width="1"/></g><path d="M-4 -28Q0 -4 4 -28M-14 -26Q-9 -8 -8 -27M8 -27Q9 -8 14 -26" fill="#df7246" stroke="none" stroke-width="1"/><path d="M-47 16Q-38 32 -6 33Q36 35 47 14Q42 39 -1 39Q-40 38 -47 16" fill="#ed8c47" stroke="none" stroke-width="1"/><path d="M-31 27C-29 17 -12 19 -7 6Q0 -6 7 6C12 19 27 17 31 27Q22 38 0 38Q-22 38 -31 27Z" fill="#fff0cf" stroke="none" stroke-width="1"/><ellipse cx="29" cy="15" rx="7.4" ry="3.5" fill="#f88067" stroke="none" stroke-width="1"/><path d="M26 13l-1 3m5 -3l-1 3" fill="none" stroke="#ffba97" stroke-width="1.1"/><g transform="scale(-1 1)" ><ellipse cx="29" cy="15" rx="7.4" ry="3.5" fill="#f88067" stroke="none" stroke-width="1"/><path d="M26 13l-1 3m5 -3l-1 3" fill="none" stroke="#ffba97" stroke-width="1.1"/></g><g transform="translate(0 0)" ><path d="M-23 7q5 -8 10 0" fill="none" stroke="#26344d" stroke-width="3.2"/><path d="M13 7q5 -8 10 0" fill="none" stroke="#26344d" stroke-width="3.2"/><path d="M-5 19Q0 33 5 19Z" fill="#df7061" stroke="#26344d" stroke-width="1.55"/><path d="M-3.5 13Q0 12 3.5 13L0 16Z" fill="#26344d" stroke="#26344d" stroke-width="1.4"/><path d="M-7 18Q-3 23 0 16Q3 23 7 18" fill="none" stroke="#26344d" stroke-width="1.9"/></g><path d="M37 15l15 -1M36 19l14 4" fill="none" stroke="#26344d" stroke-width="1.5"/><g transform="scale(-1 1)" ><path d="M37 15l15 -1M36 19l14 4" fill="none" stroke="#26344d" stroke-width="1.5"/></g></g><rect x="-9" y="-57" width="18" height="12" rx="2" fill="#c56241" stroke="none" stroke-width="1"/></g><g transform="translate(86 67) rotate(0) scale(1.8)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#fffbde" stroke="none" stroke-width="1"/></g><g transform="translate(225 37) rotate(0) scale(1.5)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#fffad0" stroke="none" stroke-width="1"/></g><g transform="translate(241 53) rotate(0) scale(0.8)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#fffad0" stroke="none" stroke-width="1"/></g><g transform="translate(341 109) rotate(0) scale(1.2)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffedb1" stroke="none" stroke-width="1"/></g></svg></template><template id="img3"><svg viewBox="0 0 360 138" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="360" height="138" rx="0" fill="#253f61" stroke="none" stroke-width="1"/><ellipse cx="310" cy="25" rx="18" ry="18" fill="#ffde9e" stroke="none" stroke-width="1"/><ellipse cx="303" cy="18" rx="16" ry="16" fill="#253f61" stroke="none" stroke-width="1"/><g transform="translate(0 6) rotate(0) scale(0.55)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffdd99" stroke="none" stroke-width="1"/></g><g transform="translate(51 35) rotate(0) scale(0.77)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffdd99" stroke="none" stroke-width="1"/></g><g transform="translate(102 64) rotate(0) scale(0.99)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffdd99" stroke="none" stroke-width="1"/></g><g transform="translate(153 11) rotate(0) scale(0.55)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffdd99" stroke="none" stroke-width="1"/></g><g transform="translate(204 40) rotate(0) scale(0.77)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffdd99" stroke="none" stroke-width="1"/></g><g transform="translate(255 69) rotate(0) scale(0.99)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffdd99" stroke="none" stroke-width="1"/></g><g transform="translate(306 16) rotate(0) scale(0.55)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffdd99" stroke="none" stroke-width="1"/></g><g transform="translate(357 45) rotate(0) scale(0.77)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffdd99" stroke="none" stroke-width="1"/></g><g transform="translate(48 74) rotate(0) scale(0.99)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffdd99" stroke="none" stroke-width="1"/></g><g transform="translate(99 21) rotate(0) scale(0.55)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffdd99" stroke="none" stroke-width="1"/></g><g transform="translate(150 50) rotate(0) scale(0.77)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffdd99" stroke="none" stroke-width="1"/></g><g transform="translate(201 79) rotate(0) scale(0.99)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffdd99" stroke="none" stroke-width="1"/></g><g transform="translate(252 26) rotate(0) scale(0.55)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffdd99" stroke="none" stroke-width="1"/></g><g transform="translate(0 61) rotate(0) scale(1)" ><rect x="0" y="0" width="40" height="90" rx="1" fill="#526488" stroke="none" stroke-width="1"/><rect x="6" y="7" width="6" height="10" rx="0" fill="#223156" stroke="none" stroke-width="1"/><rect x="17" y="7" width="6" height="10" rx="0" fill="#ffe19a" stroke="none" stroke-width="1"/><rect x="28" y="7" width="6" height="10" rx="0" fill="#223156" stroke="none" stroke-width="1"/></g><g transform="translate(42 84) rotate(0) scale(1)" ><rect x="0" y="0" width="40" height="90" rx="1" fill="#526488" stroke="none" stroke-width="1"/><rect x="6" y="7" width="6" height="10" rx="0" fill="#ffe19a" stroke="none" stroke-width="1"/><rect x="17" y="7" width="6" height="10" rx="0" fill="#223156" stroke="none" stroke-width="1"/><rect x="28" y="7" width="6" height="10" rx="0" fill="#ffe19a" stroke="none" stroke-width="1"/></g><g transform="translate(84 64) rotate(0) scale(1)" ><rect x="0" y="0" width="40" height="90" rx="1" fill="#526488" stroke="none" stroke-width="1"/><rect x="6" y="7" width="6" height="10" rx="0" fill="#223156" stroke="none" stroke-width="1"/><rect x="17" y="7" width="6" height="10" rx="0" fill="#ffe19a" stroke="none" stroke-width="1"/><rect x="28" y="7" width="6" height="10" rx="0" fill="#223156" stroke="none" stroke-width="1"/></g><g transform="translate(126 87) rotate(0) scale(1)" ><rect x="0" y="0" width="40" height="90" rx="1" fill="#526488" stroke="none" stroke-width="1"/><rect x="6" y="7" width="6" height="10" rx="0" fill="#ffe19a" stroke="none" stroke-width="1"/><rect x="17" y="7" width="6" height="10" rx="0" fill="#223156" stroke="none" stroke-width="1"/><rect x="28" y="7" width="6" height="10" rx="0" fill="#ffe19a" stroke="none" stroke-width="1"/></g><g transform="translate(168 67) rotate(0) scale(1)" ><rect x="0" y="0" width="40" height="90" rx="1" fill="#526488" stroke="none" stroke-width="1"/><rect x="6" y="7" width="6" height="10" rx="0" fill="#223156" stroke="none" stroke-width="1"/><rect x="17" y="7" width="6" height="10" rx="0" fill="#ffe19a" stroke="none" stroke-width="1"/><rect x="28" y="7" width="6" height="10" rx="0" fill="#223156" stroke="none" stroke-width="1"/></g><g transform="translate(210 90) rotate(0) scale(1)" ><rect x="0" y="0" width="40" height="90" rx="1" fill="#526488" stroke="none" stroke-width="1"/><rect x="6" y="7" width="6" height="10" rx="0" fill="#ffe19a" stroke="none" stroke-width="1"/><rect x="17" y="7" width="6" height="10" rx="0" fill="#223156" stroke="none" stroke-width="1"/><rect x="28" y="7" width="6" height="10" rx="0" fill="#ffe19a" stroke="none" stroke-width="1"/></g><g transform="translate(252 70) rotate(0) scale(1)" ><rect x="0" y="0" width="40" height="90" rx="1" fill="#526488" stroke="none" stroke-width="1"/><rect x="6" y="7" width="6" height="10" rx="0" fill="#223156" stroke="none" stroke-width="1"/><rect x="17" y="7" width="6" height="10" rx="0" fill="#ffe19a" stroke="none" stroke-width="1"/><rect x="28" y="7" width="6" height="10" rx="0" fill="#223156" stroke="none" stroke-width="1"/></g><g transform="translate(294 93) rotate(0) scale(1)" ><rect x="0" y="0" width="40" height="90" rx="1" fill="#526488" stroke="none" stroke-width="1"/><rect x="6" y="7" width="6" height="10" rx="0" fill="#ffe19a" stroke="none" stroke-width="1"/><rect x="17" y="7" width="6" height="10" rx="0" fill="#223156" stroke="none" stroke-width="1"/><rect x="28" y="7" width="6" height="10" rx="0" fill="#ffe19a" stroke="none" stroke-width="1"/></g><g transform="translate(336 73) rotate(0) scale(1)" ><rect x="0" y="0" width="40" height="90" rx="1" fill="#526488" stroke="none" stroke-width="1"/><rect x="6" y="7" width="6" height="10" rx="0" fill="#223156" stroke="none" stroke-width="1"/><rect x="17" y="7" width="6" height="10" rx="0" fill="#ffe19a" stroke="none" stroke-width="1"/><rect x="28" y="7" width="6" height="10" rx="0" fill="#223156" stroke="none" stroke-width="1"/></g><rect x="0" y="101" width="360" height="40" rx="0" fill="#112c48" stroke="none" stroke-width="1"/><g transform="translate(130 81) rotate(0) scale(1.2)" ><path d="M-50 96Q-49 28 -21 26L21 26Q44 31 51 96Z" fill="#ed7961" stroke="#26344d" stroke-width="2"/><path d="M-30 33L-21 29L19 30L28 36Q11 61 0 43Q-9 59 -30 33Z" fill="#fff0cf" stroke="#26344d" stroke-width="1.5"/><ellipse cx="0" cy="57" rx="2" ry="2" fill="#fff0cf" stroke="none" stroke-width="1"/><ellipse cx="0" cy="69" rx="2" ry="2" fill="#fff0cf" stroke="none" stroke-width="1"/><path d="M-31 44Q-38 51 -40 67" fill="none" stroke="#ffac86" stroke-width="3"/><g transform="translate(0 0) rotate(12) scale(1)" ><path d="M-46 1Q-49 -14 -46 -36Q-45 -43 -39 -40L-19 -27Q-9 -30 0 -29Q12 -30 20 -27L40 -40Q46 -44 47 -37Q49 -17 46 -2C60 30 27 41 0 40C-32 41 -59 29 -46 1Z" fill="#ffaf61" stroke="#26344d" stroke-width="2.25"/><path d="M-40 -31L-26 -23Q-34 -20 -40 -13Z" fill="#f69280" stroke="none" stroke-width="1"/><path d="M-44 -27L-43 -36L-22 -24" fill="none" stroke="#ffcd82" stroke-width="2.7"/><path d="M-47 5Q-36 3 -35 6Q-35 9 -47 10M-46 14Q-35 11 -34 14Q-34 16 -44 19" fill="#df7246" stroke="none" stroke-width="1"/><g transform="scale(-1 1)" ><path d="M-40 -31L-26 -23Q-34 -20 -40 -13Z" fill="#f69280" stroke="none" stroke-width="1"/><path d="M-44 -27L-43 -36L-22 -24" fill="none" stroke="#ffcd82" stroke-width="2.7"/><path d="M-47 5Q-36 3 -35 6Q-35 9 -47 10M-46 14Q-35 11 -34 14Q-34 16 -44 19" fill="#df7246" stroke="none" stroke-width="1"/></g><path d="M-4 -28Q0 -4 4 -28M-14 -26Q-9 -8 -8 -27M8 -27Q9 -8 14 -26" fill="#df7246" stroke="none" stroke-width="1"/><path d="M-47 16Q-38 32 -6 33Q36 35 47 14Q42 39 -1 39Q-40 38 -47 16" fill="#ed8c47" stroke="none" stroke-width="1"/><path d="M-31 27C-29 17 -12 19 -7 6Q0 -6 7 6C12 19 27 17 31 27Q22 38 0 38Q-22 38 -31 27Z" fill="#fff0cf" stroke="none" stroke-width="1"/><ellipse cx="29" cy="15" rx="7.4" ry="3.5" fill="#f88067" stroke="none" stroke-width="1"/><path d="M26 13l-1 3m5 -3l-1 3" fill="none" stroke="#ffba97" stroke-width="1.1"/><g transform="scale(-1 1)" ><ellipse cx="29" cy="15" rx="7.4" ry="3.5" fill="#f88067" stroke="none" stroke-width="1"/><path d="M26 13l-1 3m5 -3l-1 3" fill="none" stroke="#ffba97" stroke-width="1.1"/></g><g transform="translate(0 0)" ><path d="M-23 7q5 -8 10 0" fill="none" stroke="#26344d" stroke-width="3.2"/><path d="M13 7q5 -8 10 0" fill="none" stroke="#26344d" stroke-width="3.2"/><path d="M-5 19Q0 33 5 19Z" fill="#df7061" stroke="#26344d" stroke-width="1.55"/><path d="M-3.5 13Q0 12 3.5 13L0 16Z" fill="#26344d" stroke="#26344d" stroke-width="1.4"/><path d="M-7 18Q-3 23 0 16Q3 23 7 18" fill="none" stroke="#26344d" stroke-width="1.9"/></g><path d="M37 15l15 -1M36 19l14 4" fill="none" stroke="#26344d" stroke-width="1.5"/><g transform="scale(-1 1)" ><path d="M37 15l15 -1M36 19l14 4" fill="none" stroke="#26344d" stroke-width="1.5"/></g></g><path d="M-38 72Q-32 50 -18 54Q-7 59 -14 69Q-23 80 -38 72Z" fill="#ffaf61" stroke="#26344d" stroke-width="2"/><path d="M-23 55l-1 4m6 -3l-1 4" fill="none" stroke="#26344d" stroke-width="1.3"/><g transform="scale(-1 1)" ><path d="M-38 72Q-32 50 -18 54Q-7 59 -14 69Q-23 80 -38 72Z" fill="#ffaf61" stroke="#26344d" stroke-width="2"/><path d="M-23 55l-1 4m6 -3l-1 4" fill="none" stroke="#26344d" stroke-width="1.3"/></g></g><g transform="translate(240 78) rotate(0) scale(1.17)" ><g transform="scale(-1 1)" ><path d="M-50 96Q-49 28 -21 26L21 26Q44 31 51 96Z" fill="#62a59f" stroke="#26344d" stroke-width="2"/><path d="M-30 33L-21 29L19 30L28 36Q11 61 0 43Q-9 59 -30 33Z" fill="#fff0cf" stroke="#26344d" stroke-width="1.5"/><ellipse cx="0" cy="57" rx="2" ry="2" fill="#fff0cf" stroke="none" stroke-width="1"/><ellipse cx="0" cy="69" rx="2" ry="2" fill="#fff0cf" stroke="none" stroke-width="1"/><path d="M-31 44Q-38 51 -40 67" fill="none" stroke="#8ecfc2" stroke-width="3"/><g transform="translate(0 0) rotate(6) scale(1)" ><path d="M-46 1Q-49 -14 -46 -36Q-45 -43 -39 -40L-19 -27Q-9 -30 0 -29Q12 -30 20 -27L40 -40Q46 -44 47 -37Q49 -17 46 -2C60 30 27 41 0 40C-32 41 -59 29 -46 1Z" fill="#95bdca" stroke="#26344d" stroke-width="2.25"/><path d="M-40 -31L-26 -23Q-34 -20 -40 -13Z" fill="#f69280" stroke="none" stroke-width="1"/><path d="M-44 -27L-43 -36L-22 -24" fill="none" stroke="#cce5dc" stroke-width="2.7"/><path d="M-47 5Q-36 3 -35 6Q-35 9 -47 10M-46 14Q-35 11 -34 14Q-34 16 -44 19" fill="#567f9b" stroke="none" stroke-width="1"/><g transform="scale(-1 1)" ><path d="M-40 -31L-26 -23Q-34 -20 -40 -13Z" fill="#f69280" stroke="none" stroke-width="1"/><path d="M-44 -27L-43 -36L-22 -24" fill="none" stroke="#cce5dc" stroke-width="2.7"/><path d="M-47 5Q-36 3 -35 6Q-35 9 -47 10M-46 14Q-35 11 -34 14Q-34 16 -44 19" fill="#567f9b" stroke="none" stroke-width="1"/></g><path d="M-4 -28Q0 -4 4 -28M-14 -26Q-9 -8 -8 -27M8 -27Q9 -8 14 -26" fill="#567f9b" stroke="none" stroke-width="1"/><path d="M-47 16Q-38 32 -6 33Q36 35 47 14Q42 39 -1 39Q-40 38 -47 16" fill="#709cae" stroke="none" stroke-width="1"/><path d="M-31 27C-29 17 -12 19 -7 6Q0 -6 7 6C12 19 27 17 31 27Q22 38 0 38Q-22 38 -31 27Z" fill="#fff0cf" stroke="none" stroke-width="1"/><ellipse cx="29" cy="15" rx="7.4" ry="3.5" fill="#f19580" stroke="none" stroke-width="1"/><path d="M26 13l-1 3m5 -3l-1 3" fill="none" stroke="#ffba97" stroke-width="1.1"/><g transform="scale(-1 1)" ><ellipse cx="29" cy="15" rx="7.4" ry="3.5" fill="#f19580" stroke="none" stroke-width="1"/><path d="M26 13l-1 3m5 -3l-1 3" fill="none" stroke="#ffba97" stroke-width="1.1"/></g><g transform="translate(0 0)" ><path d="M-23 7q5 -8 10 0" fill="none" stroke="#26344d" stroke-width="3.2"/><path d="M13 7q5 -8 10 0" fill="none" stroke="#26344d" stroke-width="3.2"/><path d="M-5 19Q0 33 5 19Z" fill="#df7061" stroke="#26344d" stroke-width="1.55"/><path d="M-3.5 13Q0 12 3.5 13L0 16Z" fill="#26344d" stroke="#26344d" stroke-width="1.4"/><path d="M-7 18Q-3 23 0 16Q3 23 7 18" fill="none" stroke="#26344d" stroke-width="1.9"/></g><path d="M37 15l15 -1M36 19l14 4" fill="none" stroke="#26344d" stroke-width="1.5"/><g transform="scale(-1 1)" ><path d="M37 15l15 -1M36 19l14 4" fill="none" stroke="#26344d" stroke-width="1.5"/></g></g><path d="M-38 72Q-32 50 -18 54Q-7 59 -14 69Q-23 80 -38 72Z" fill="#95bdca" stroke="#26344d" stroke-width="2"/><path d="M-23 55l-1 4m6 -3l-1 4" fill="none" stroke="#26344d" stroke-width="1.3"/><g transform="scale(-1 1)" ><path d="M-38 72Q-32 50 -18 54Q-7 59 -14 69Q-23 80 -38 72Z" fill="#95bdca" stroke="#26344d" stroke-width="2"/><path d="M-23 55l-1 4m6 -3l-1 4" fill="none" stroke="#26344d" stroke-width="1.3"/></g></g></g><g transform="translate(130 115) rotate(7) scale(1.4)" ><rect x="-24" y="-13" width="48" height="28" rx="5" fill="#62768c" stroke="#26344d" stroke-width="2"/><rect x="-17" y="-17" width="10" height="5" rx="1" fill="#273655" stroke="none" stroke-width="1"/><ellipse cx="2" cy="1" rx="11" ry="11" fill="#26344d" stroke="none" stroke-width="1"/><ellipse cx="2" cy="1" rx="8" ry="8" fill="#a3dad4" stroke="none" stroke-width="1"/><ellipse cx="2" cy="1" rx="6" ry="6" fill="#26344d" stroke="none" stroke-width="1"/><ellipse cx="5" cy="-2" rx="2" ry="2" fill="#e9f8ef" stroke="none" stroke-width="1"/><ellipse cx="17" cy="-7" rx="2" ry="2" fill="#ffca84" stroke="none" stroke-width="1"/></g><g transform="translate(87 94) rotate(0) scale(1.8)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#fff" stroke="none" stroke-width="1"/></g><path d="M-8 5Q77 32 173 -1 M207 0Q259 24 368 6" fill="none" stroke="#e6ac80" stroke-width="1.5"/><ellipse cx="11" cy="8" rx="3" ry="3" fill="#ffcf89" stroke="none" stroke-width="1"/><ellipse cx="46" cy="14.11463149620404" rx="3" ry="3" fill="#ffcf89" stroke="none" stroke-width="1"/><ellipse cx="81" cy="15.885753430684428" rx="3" ry="3" fill="#ffcf89" stroke="none" stroke-width="1"/><ellipse cx="116" cy="12.055254817984427" rx="3" ry="3" fill="#ffcf89" stroke="none" stroke-width="1"/><ellipse cx="151" cy="5.344118494234127" rx="3" ry="3" fill="#ffcf89" stroke="none" stroke-width="1"/><ellipse cx="220" cy="6" rx="3" ry="3" fill="#ffcf89" stroke="none" stroke-width="1"/><ellipse cx="261" cy="10.91514940980599" rx="3" ry="3" fill="#ffcf89" stroke="none" stroke-width="1"/><ellipse cx="302" cy="11.63787284211195" rx="3" ry="3" fill="#ffcf89" stroke="none" stroke-width="1"/><ellipse cx="343" cy="7.551716097966665" rx="3" ry="3" fill="#ffcf89" stroke="none" stroke-width="1"/></svg></template>
  <template id="read0"><div class="art"><svg viewBox="0 0 360 138" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="360" height="138" rx="0" fill="#283f68" stroke="none" stroke-width="1"/><rect x="0" y="44" width="360" height="67" rx="0" fill="#58567f" stroke="none" stroke-width="1"/><rect x="0" y="72" width="360" height="35" rx="0" fill="#dc8c81" stroke="none" stroke-width="1"/><ellipse cx="203" cy="34" rx="19" ry="19" fill="#ffdf9d" stroke="none" stroke-width="1"/><ellipse cx="196" cy="27" rx="16" ry="16" fill="#283f68" stroke="none" stroke-width="1"/><g transform="translate(63 8) rotate(0) scale(0.78)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffe8aa" stroke="none" stroke-width="1"/></g><g transform="translate(104 39) rotate(0) scale(0.78)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffe8aa" stroke="none" stroke-width="1"/></g><g transform="translate(145 38) rotate(0) scale(0.78)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffe8aa" stroke="none" stroke-width="1"/></g><g transform="translate(186 37) rotate(0) scale(0.78)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffe8aa" stroke="none" stroke-width="1"/></g><g transform="translate(227 36) rotate(0) scale(0.78)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffe8aa" stroke="none" stroke-width="1"/></g><g transform="translate(268 35) rotate(0) scale(0.78)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffe8aa" stroke="none" stroke-width="1"/></g><g transform="translate(309 34) rotate(0) scale(0.78)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffe8aa" stroke="none" stroke-width="1"/></g><g transform="translate(0 42) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/></g><g transform="translate(32 65) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/></g><g transform="translate(64 45) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/></g><g transform="translate(96 68) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/></g><g transform="translate(128 48) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/></g><g transform="translate(160 71) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/></g><g transform="translate(192 51) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/></g><g transform="translate(224 74) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/></g><g transform="translate(256 54) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/></g><g transform="translate(288 77) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/></g><g transform="translate(320 57) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/></g><g transform="translate(352 80) rotate(0) scale(1)" ><rect x="0" y="0" width="30" height="65" rx="0" fill="#475179" stroke="none" stroke-width="1"/><rect x="5" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/><rect x="14" y="6" width="4" height="8" rx="0" fill="#263957" stroke="none" stroke-width="1"/><rect x="23" y="6" width="4" height="8" rx="0" fill="#ffcc80" stroke="none" stroke-width="1"/></g><rect x="0" y="108" width="360" height="30" rx="0" fill="#b77658" stroke="none" stroke-width="1"/><rect x="0" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="21" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="42" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="63" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="84" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="105" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="126" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="147" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="168" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="189" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="210" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="231" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="252" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="273" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="294" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="315" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="336" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="357" y="79" width="2" height="29" rx="0" fill="#273955" stroke="none" stroke-width="1"/><rect x="0" y="76" width="360" height="4" rx="1" fill="#243351" stroke="none" stroke-width="1"/><g transform="translate(138 105) rotate(0) scale(1.15)" ><path d="M-11 16l4 -19h17l4 19M-8 -3l-4 -19" fill="none" stroke="#26344d" stroke-width="3"/><rect x="-12" y="-4" width="24" height="5" rx="2" fill="#ffba70" stroke="#26344d" stroke-width="1.4"/><rect x="-16" y="-24" width="8" height="19" rx="3" fill="#f39c7d" stroke="#26344d" stroke-width="1.6"/></g><g transform="translate(223 105) rotate(0) scale(1.15)" ><g transform="scale(-1 1)" ><path d="M-11 16l4 -19h17l4 19M-8 -3l-4 -19" fill="none" stroke="#26344d" stroke-width="3"/><rect x="-12" y="-4" width="24" height="5" rx="2" fill="#ffba70" stroke="#26344d" stroke-width="1.4"/><rect x="-16" y="-24" width="8" height="19" rx="3" fill="#f39c7d" stroke="#26344d" stroke-width="1.6"/></g></g><rect x="178" y="91" width="5" height="34" rx="1" fill="#26344d" stroke="none" stroke-width="1"/><rect x="155" y="88" width="51" height="6" rx="3" fill="#f6bf79" stroke="#26344d" stroke-width="1.7"/><rect x="0" y="0" width="20" height="138" rx="0" fill="#26344d" stroke="none" stroke-width="1"/><rect x="339" y="0" width="21" height="138" rx="0" fill="#26344d" stroke="none" stroke-width="1"/><path d="M35 0v138M324 0v138" fill="none" stroke="#26344d" stroke-width="4.5"/><path d="M0 0H100Q88 65 46 88Q64 104 77 138H0Z" fill="#e39078" stroke="#26344d" stroke-width="1.8"/><path d="M360 0H266Q286 70 319 88Q301 104 292 138H360Z" fill="#e39078" stroke="#26344d" stroke-width="1.8"/><path d="M72 0Q69 60 33 85M287 0Q296 56 334 85M19 88h29M318 88h25" fill="none" stroke="#ffd699" stroke-width="3"/><g transform="translate(169 35) rotate(0) scale(0.88)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffdf93" stroke="none" stroke-width="1"/></g><g transform="translate(234 40) rotate(0) scale(0.7)" ><path d="M0 -6Q.6 -.8 4.5 0Q.6 .6 0 6Q-.8 .5 -4.5 0Q-.6 -.7 0 -6Z" fill="#ffdf93" stroke="none" stroke-width="1"/></g></svg></div><h2>今晚 · 周四 · 视频刚接通</h2>
@@ -575,265 +577,226 @@ const FIVEART = (() => {
 })();
 
 ;
-const Cuts={"intro":[["阿时","宝宝！带露台那套，一个月少三百！我约了周六去看。"],["小禾","阿时，我想把我这儿再续一年。"],["","阿时那句「我厉不厉害」都说出一半了。"],["","他俩谈了八个月，住在城里两头。说好了下个月小禾的租约一到，就搬到一起。"]],"original":[["阿时","你都决定好了，我还能说什么。"],["小禾","我什么时候说我决定好了？"],["阿时","……"],["小禾","你是不是生气了？"],["阿时","嗯。"],["小禾","那你刚刚还说好。"],["阿时","我说不好，你就愿意搬了吗？"],["","小禾没说话。"],["阿时","宝宝，我其实特别想知道一件事。"],["小禾","什么？"],["阿时","你是今天才突然不想跟我住的，还是已经想了很久了？"],["","阿时手机上，给中介的消息已经打好了。"],["","「不好意思啊，周六我们就不去看了。」"],["","拇指停在发送键上。他没按下去。"],["小禾","上礼拜五。"],["阿时","……礼拜五？"],["小禾","就你学我撒娇那天。"],["","他把中介的聊天框退了出去。"],["阿时","后来咱俩又聊了有四十分钟吧？"],["小禾","嗯。"],["阿时","可是宝宝，那天是你不让我挂的呀。"]],"before":[["","小禾白天在照相馆给三十多个人拍了证件照。晚上躺在床上，隔着手机看男朋友打包。"],["","阿时把最后一摞书塞进纸箱。他跟室友老陶说好了，下个月搬去跟小禾住，这间房留给老陶的弟弟。"],["小禾","哎，你手机往后挪一点。"],["阿时","还看不清啊？"],["小禾","我要看见你后面那扇门。对。你出去一下，再进来。"],["阿时","……又来？"],["小禾","最后一遍。快嘛。"],["","阿时出去了。门把手动了一下。"]],"door":[["阿时","宝宝，我下班啦！"],["小禾","在厨房！快去洗手，马上就能吃了。"],["阿时","今天你做饭啊？"],["小禾","嗯呐。"],["阿时","那我在外面吃过了。"],["小禾","滚出去！"],["","门真关上了。小禾在被子里笑得直蹬腿。"],["","过了两秒，门又开了一条缝。"],["阿时","老婆，我错了。今天吃什么呀？"],["","小禾一下没出声。"],["阿时","喂？"],["小禾","你……你把刚才那句再说一遍。"],["阿时","今天吃什么呀？"],["小禾","前面那句！"],["阿时","我错了。"],["小禾","阿时！"],["","他把门带上，坐回手机跟前。脸凑得很近，声音倒小了。"],["阿时","老婆。"],["","小禾一把扯起被子，连手机一块儿蒙了进去。"],["阿时","不是，怎么还给我关灯了？"],["","隔着被子，闷闷地传来一声「嗯」。"]],"call":[["","过了好一会儿，她才又露出脸。两个人说起各自今天上班的事。阿时讲到下午那场试吃会，打了个哈欠。"],["小禾","那……"],["阿时","我没困啊，宝宝。"],["小禾","我还什么都没说呢。"],["阿时","你是不是又要说「那你早点睡吧」？"],["","他猜对了。看他打哈欠，她刚才偷偷松了口气。"],["小禾","那……今天早点挂好不好？我想自己待会儿。"],["阿时","好呀。那晚安啦，宝宝。"],["","两个人挥手。他又凑过来。"],["阿时","哎，等会儿。你是不是少说了一句？"],["小禾","嗯？哪句？"],["","他捏着嗓子学她。"],["阿时","你再陪我十分钟嘛。"],["","小禾笑了。两个人刚在一起时，睡前说好就打五分钟，聊上一个多钟头，还总有话要讲。"],["小禾","你就记得我撒娇。你怎么不学学你自己？"],["阿时","我怎么啦？"],["","她清了清嗓子，把声音压低。"],["小禾","那你睡吧，宝宝。明早还得起来洗头呢。"],["阿时","我这多体贴啊。"],["小禾","我那天连头都不打算洗了。闹钟往后拨了十分钟，跟你说，明天扎个丸子头，你再陪我十分钟——"],["阿时","好呀。"],["","两个人一块儿笑了。"],["小禾","对！就这个德行。我连那个「嘛」都没说完。"],["阿时","那你今天再跟我撒个娇呗。"],["","她差点就说了。"],["小禾","我才不上当呢。说了你又不让我挂了。"],["阿时","那我不闹了。真困啦？"],["小禾","嗯……也没那么困。"],["","他把手机拿远了点。"],["阿时","你最近……是不是没那么想跟我说话了？"],["小禾","哪有啊，回家路上还在想你呢。我就是这两天有点累。"],["阿时","那你歇会儿吧，宝宝。"],["","他朝她挥了挥手。手还没放下，笑就没了。"]],"extra":[["小禾","哎，等一下。刚才你说下午试吃，后来呢？他们选了你那个没有？"],["","阿时又笑了。"],["阿时","选了！我们组那个鸡蛋三明治，拿了第一。你不是说太咸，肯定过不了吗？"],["小禾","我说的是你做给我吃的那个！"],["阿时","对啊。我后来改了三回了。"],["","他把手机重新架好。"],["","又聊了四十分钟。"],["","通话结束，小禾侧过身，把脸埋进枕头里，长长地出了一口气。"],["","这回没人看见。"]],"band":[["","那是小禾头一回自己接的活。大学室友乔乔的乐队要办专场，请她拍海报。"],["","拍之前，阿时陪她练了两遍怎么跟好朋友开价。第一遍，她报八百，临了心虚，还要请全乐队吃饭。第二遍，阿时问能带家属吗，被她挂了视频。"],["","后来她咬咬牙，把八百的报价发出去，没提吃饭。乔乔转来四百块定金。"],["","这会儿，三个人挤在排练室里，正为谁坐谁站吵得起劲。"],["","鼓手说自己每次拍照都像坐在后三排等着开家长会。贝斯手说，那咱俩换，你来前头站，我在后头敲。"],["乔乔","打住。今天这半天八百块钱。你们等她走了再吵。"],["小禾","你俩接着吵。"],["","小禾蹲低了点，连按了几下快门。"],["小禾","乔乔，过来，给你看个东西。"],["","她把相机递给乔乔看。刚刚那两个人在抢鼓凳，乔乔站在当中，一手拎着一个人的后领子。眼线蹭开了一点，凶得很漂亮。"],["乔乔","我靠。这个我妈可千万别给人看。"],["小禾","那你喜欢吗？"],["乔乔","你把我手机给我。我要换头像。"],["","排练室门外，阿时来接她。小禾一看见他就冲过去。"],["小禾","你猜他们选了哪张？"],["阿时","选好啦？那现在是不是该请吃饭了？"],["小禾","想得美。我又没答应请客。"],["阿时","哎呀，那我白来了。家属饿死了。"],["","小禾把相机挂到他脖子上，伸手牵他。"],["小禾","走，姐姐今天有钱，请你吃烤肉。"]],"hug":[["","阿时背着她的器材包。两个人抱了好久。"],["阿时","我要走了啊。"],["小禾","嗯。"],["","他试着往后退了一步。她跟着往前挪了一步。"],["阿时","要不我上去陪你挑照片？我保证不讲话。"],["","她的脚停住了。"],["小禾","你明天不是还得早起吗？"],["阿时","也是。那你挑完了给我看一眼啊。"],["小禾","嗯。你先别动，再抱会儿。"],["","那天他走以后，小禾把地垫拖到电脑前，坐在地上吃了一整盒冰西瓜。刚倒完照片，她又从头全看了一遍。"],["","有一张糊得只剩下乔乔的一只鼻孔。她自己笑了半天。"],["","阿时发过来一张露台的照片。中介回他了，房租还可以再商量。"],["","她把那张鼻孔发给乔乔，挑了张好看的发给阿时。等他夸完，她才回那张露台。"],["小禾","好呀，你问问看。"],["","她又发了只原地转圈的小狗。"]],"poster":[["","乔乔把海报终稿发给小禾。排练室里那张，三个人笑得东倒西歪。底下有一行小字。"],["海报","摄影　小禾"],["乔乔","我妈换头像了。"],["小禾","换的哪张？"],["乔乔","你觉得呢。"],["","紧跟着一张截图。乔乔的妈妈，头像是她闺女拎着两个男人的后领子。"]],"concert":[["","小禾替店里收完尾赶到的时候，天已经黑了。"],["","入口贴了一整排海报。她找了好久才在角落里找着自己的名字。字印得有点低，她蹲了下去。"],["","旁边「咔嚓」一声。"],["小禾","谁啊？"],["","阿时也蹲着，举着手机。"],["小禾","你不是说搬东西，赶不上吗？"],["阿时","我把书先塞老陶车上了。明天他要上班，我六点得起来搬。"],["小禾","快给我看！"],["","照片里，她蹲在自己名字边上，一只手指头点着那两个字，另一只手捂着嘴。眼睛笑没了。"],["小禾","哎，这张我好喜欢。你再给我拍张全的。"],["","阿时退到窄巷对面，举起手机。她身后的海报就贴在场馆隔壁便利店的玻璃窗上。"],["阿时","美女，下巴收一点啊。好，别笑了啊。"],["","这是小禾每天在店里说八百遍的话。九个月前，阿时去拍入职照，头一回见她，越叫他别笑，他越想笑。"],["小禾","我没笑！"],["阿时","我这儿看得挺清楚的。"],["","连她那天回他的这句，他都学得一模一样。"],["小禾","你有病啊！你给我小点声！"],["","进场的人都在看。她冲他比了个小小的拳头。"]],"lift":[["","一路上他学她隔着巷子凶人的样子。送她到家门口，按了电梯，还在学。她伸手去捂他的嘴，他一偏头，亲在她手心上。"],["小禾","哎呀，我刚摸了电梯。"],["","阿时笑得靠在墙上。电梯到了，他倒着往里退。"],["阿时","走了啊，摄影老师。那张千万别把我裁了。"],["小禾","哪张有你啊？"],["阿时","你放大看。便利店玻璃上。"]],"photo":[["","小禾低下头，放大照片。玻璃上有个小小的阿时，隔着一条巷子，笑得跟那张入职照上一模一样。"],["","电梯门开始往中间合。"]]}
+const Cuts={"intro":[["阿时","宝宝！带露台那套，一个月少三百！我约了周六去看。"],["小禾","阿时，我想把我这儿再续一年。"],["","你那句「我厉不厉害」才说了一半。"],["","你和小禾谈了八个月，住在城里两头。说好了下个月她的租约一到，就搬到一起。"]],"before":[["","你把最后一摞书塞进纸箱。你跟室友老陶说好了，下个月搬走，这间房留给他弟弟。"],["","手机支在书桌上。小禾今天给三十多个人拍了证件照，这会儿裹着被子，还是忍不住指挥你。"],["小禾","哎，你手机往后挪一点。"],["阿时","还看不清啊？"],["小禾","我要看见你后面那扇门。对。你出去一下，再进来。"],["阿时","……又来？"],["小禾","最后一遍。快嘛。"],["","你把自己关在门外，拧了拧门把手。"]],"door":[["阿时","宝宝，我下班啦！"],["小禾","在厨房！快去洗手，马上就能吃了。"],["阿时","今天你做饭啊？"],["小禾","嗯呐。"],["阿时","那我在外面吃过了。"],["小禾","滚出去！"],["","你还真把门关上了。隔着门都能听见她笑。"],["","你把门推开一条缝。"],["阿时","老婆，我错了。今天吃什么呀？"],["","她一下没出声。"],["阿时","喂？"],["小禾","你……你把刚才那句再说一遍。"],["阿时","今天吃什么呀？"],["小禾","前面那句！"],["阿时","我错了。"],["小禾","阿时！"],["","你把门带上，坐回手机跟前。脸凑得很近，声音倒小了。"],["阿时","老婆。"],["","她一把扯起被子，屏幕黑了。"],["阿时","不是，怎么还给我关灯了？"],["","隔着被子，闷闷地传来一声「嗯」。"]],"call":[["","过了好一会儿，她才又露出脸。你给她讲下午那场试吃会，讲着讲着，打了个哈欠。"],["小禾","那……"],["阿时","我没困啊，宝宝。"],["小禾","我还什么都没说呢。"],["阿时","你是不是又要说「那你早点睡吧」？"],["","她点了点头。"],["小禾","那……今天早点挂好不好？我想自己待会儿。"],["阿时","好呀。那晚安啦，宝宝。"],["","你俩冲对方挥手。你没忍住，又凑了过去。"],["阿时","哎，等会儿。你是不是少说了一句？"],["小禾","嗯？哪句？"],["","你捏着嗓子学她。"],["阿时","你再陪我十分钟嘛。"],["","她笑了。刚在一起时，睡前说好就打五分钟，聊上一个多钟头，还总有话要讲。"],["小禾","你就记得我撒娇。你怎么不学学你自己？"],["阿时","我怎么啦？"],["","她清了清嗓子，把声音压低。"],["小禾","那你睡吧，宝宝。明早还得起来洗头呢。"],["阿时","我这多体贴啊。"],["小禾","我那天连头都不打算洗了。闹钟往后拨了十分钟，跟你说，明天扎个丸子头，你再陪我十分钟——"],["阿时","好呀。"],["","你俩一块儿笑了。"],["小禾","对！就这个德行。我连那个「嘛」都没说完。"],["阿时","那你今天再跟我撒个娇呗。"],["","她张了张嘴，停了一下。"],["小禾","我才不上当呢。说了你又不让我挂了。"],["阿时","那我不闹了。真困啦？"],["小禾","嗯……也没那么困。"],["","你把手机拿远了点。"],["阿时","你最近……是不是没那么想跟我说话了？"],["小禾","哪有啊，回家路上还在想你呢。我就是这两天有点累。"],["阿时","那你歇会儿吧，宝宝。"],["","你朝她挥了挥手。笑着说完晚安，还没挂断，你的嘴角就落了下来。"]],"extra":[["小禾","哎，等一下。刚才你说下午试吃，后来呢？他们选了你那个没有？"],["","你又笑了。"],["阿时","选了！我们组那个鸡蛋三明治，拿了第一。你不是说太咸，肯定过不了吗？"],["小禾","我说的是你做给我吃的那个！"],["阿时","对啊。我后来改了三回了。"],["","你把手机重新架好。"],["","又聊了四十分钟。"]],"band":[["","那是小禾头一回自己接活，给大学室友乔乔的乐队拍海报。前一晚，她拉着你练了两遍怎么开价。"],["","第一遍，她报八百，临了还要请全乐队吃饭。第二遍，你问能不能带家属。她直接挂了视频。"],["","你在排练室门口等她。她冲出来，把相机往你怀里一塞。"],["小禾","你猜他们选了哪张？"],["","屏幕上，两个男生在抢鼓凳。乔乔站在当中，一手拎着一个人的后领子。"],["小禾","她刚还说千万别给她妈看。结果呢，自己先换上头像了！"],["阿时","选好啦？那现在是不是该请吃饭了？"],["小禾","想得美。我又没答应请客。"],["阿时","哎呀，那我白来了。家属饿死了。"],["","她把相机挂到你脖子上，伸手牵你。"],["小禾","走，姐姐今天有钱，请你吃烤肉。"]],"hug":[["","你背着她的器材包。两个人抱了好久。"],["阿时","我要走了啊。"],["小禾","嗯。"],["","你往后退了一步。她跟着往前挪了一步。"],["阿时","要不我上去陪你挑照片？我保证不讲话。"],["","她的脚停住了。"],["小禾","你明天不是还得早起吗？"],["阿时","也是。那你挑完了给我看一眼啊。"],["小禾","嗯。你先别动，再抱会儿。"],["","回去路上，你给她发了那张露台的照片。"],["阿时","中介说租金还能商量。我再砍砍？"],["小禾","好呀，你问问看。"],["","她又发了只原地转圈的小狗。"]],"poster":[["","小禾把乐队的海报转给你。底下有一行小字。"],["海报","摄影　小禾"],["小禾","阿时！乔乔她妈换头像了。"],["阿时","不会吧。"],["小禾","就是那张！"],["","紧跟着一张截图。乔乔妈妈的头像，正是她闺女拎着两个男人的后领子。"]],"concert":[["","你赶到时天都黑了。隔着人群，你一眼看见小禾。"],["","她沿着一排海报挨张地找，终于在角落里找着自己的名字。字印得有点低，她蹲了下去。"],["","你也蹲下，按了快门。"],["小禾","谁啊？"],["","她一转头，跟你撞了个正着。"],["小禾","你不是说搬东西，赶不上吗？"],["阿时","我把书先塞老陶车上了。明天他要上班，我六点得起来搬。"],["小禾","快给我看！"],["","照片里，她蹲在自己名字边上，一只手点着那两个字，另一只手捂着嘴。眼睛笑没了。"],["小禾","哎，这张我好喜欢。你再给我拍张全的。"],["","你退到窄巷对面，举起手机。海报就贴在场馆隔壁便利店的玻璃窗上。"],["阿时","美女，下巴收一点啊。好，别笑了啊。"],["","九个月前，你去拍入职照，头一回见她。她越叫你别笑，你越想笑。"],["小禾","我没笑！"],["阿时","我这儿看得挺清楚的。"],["","连她那天回你的这句，你都学得一模一样。"],["小禾","你有病啊！你给我小点声！"],["","进场的人都在看。她冲你比了个小小的拳头。"]],"lift":[["","你一路学她隔着巷子凶人的样子。送到她家门口，按了电梯，还在学。她伸手来捂你的嘴，你一偏头，亲在她手心上。"],["小禾","哎呀，我刚摸了电梯。"],["","你笑得靠在了墙上。电梯到了。"],["阿时","走了啊，摄影老师。那张千万别把我裁了。"],["小禾","哪张有你啊？"],["阿时","你放大看。便利店玻璃上。"]]}
 ;
-// Past scenes belong to the script. Only decisions in the present enter the ledger.
-// Rows are [speaker, text]. No inference, markup or matching on player-written text.
+// 阿时 is the only playable character. A character's reply never enters the decision log.
 const Season=(()=>{
- const H=t=>['小禾',t], A=t=>['阿时',t], N=t=>['',t], D=t=>['房东',t], M=t=>['中介',t]
+ const role='阿时',H=t=>['小禾',t],A=t=>[role,t],N=t=>['',t],M=t=>['中介',t]
  const options=(...pairs)=>pairs.map(([k,t])=>({k,t}))
- const opening=options(['ok','好。那我跟中介说周六不去了。'],['ask','你是不是……不想跟我住了？'],['wish','宝宝，我真的盼了好久了。'])
- const echoes={
-  ok:options(['meet','那……你周六还来找我吗？'],['why','你都不问问我为什么呀？']),
-  ask:options(['visit','哪有啊。周六咱俩先去看看嘛。'],['last','上礼拜挂了电话，我就有点怕了。']),
-  wish:options(['yes','那不续了。咱俩还是一起住吧。'],['space','我也盼啊。可我又有点怕。']),
-  own:options(['tell','我想跟你说说我为什么想续租。'],['later','我还没想好怎么跟你说。'])
- }
+ const keys=['open','booking','friday','lease','door']
  const verdicts=options(['yes','会，我喜欢这样的相处。'],['mixed','有时候很幸福，有时候也累。'],['no','这一次，我不太想。'],['unsure','我还说不准。'])
- const keys=['open','echo','friday','lease','door']
  function facts(s){
-  const a=s.open?.k,b=s.echo?.k,f=s.friday?.k,l=s.lease?.k,e=s.door?.k
-  // Saying "I'll cancel" never counts as pressing send.
-  const sent=b==='meet',draft=a==='ok'&&!sent,agreed=b==='visit',byText=agreed||b==='later'
-  const available=!sent
-  return {a,b,f,l,e,sent,draft,available,agreed,byText,delayed:f==='quiet',
-    channel:byText?'微信':'视频',view:available?'带露台那套':'另一套两居室',
-    slot:sent?'cancelled':draft?'draft':agreed?'confirmed':'reserved',
-    home:l==='apart'?'各自续租或另找':l==='joint'?(available?'露台房':'两居室'):l==='trial'?'短租一个月':'待定'}
+  const [a,b,f,l,e]=keys.map(k=>s[k]?.k)
+  return {a,b,f,l,e,sent:b==='cancel',delayed:f==='pause',draft:a==='ok'&&b!=='cancel'}
  }
  function choices(key,s){
-  const {a,b,f,l,sent}=facts(s)
+  const {a,sent,l}=facts(s)
   switch(key){
-   case 'open':return opening
-   case 'echo':return echoes[a]
+   case 'open':return options(['ok','好。那我跟中介说周六不去了。'],['ask','你是不是……不想跟我住了？'],['wish','宝宝，我真的盼了好久了。'])
+   case 'booking':return options(
+    ['hold',({ok:'我哪敢问啊。万一你说，早就不想跟我住了呢。',ask:'那你从什么时候开始想续租的？礼拜天你还让我去问房租呢。',wish:'别别别。你刚才想跟我说什么？我听着呢。',own:'你慢慢说。周六那套我先留着。'})[a]],
+    ['cancel',a==='ok'?'我以为你都想好了。看房我先推了吧，我现在心里有点乱。':'先把看房推了吧。我怕咱俩一去，你又不好意思说不想了。'])
    case 'friday':return options(
-    ['warm','你叫我老婆那一下，我真想马上搬过去。'],
-    ['tired',b==='last'?'我还没说完。那晚挂了电话，我居然松了一口气。':'我看你不笑了，才又叫住你。挂了以后，我长长地松了口气。'],
-    ['check','那晚我说想自己待会儿，你当时听成什么了？'],
-    ['quiet','先不提这四十分钟，让他吃饭']
-   )
+    ['happy','啊？我那天还美了半宿。我以为你也舍不得挂。'],
+    ['askMore','那后来那四十分钟呢？你一直都想挂吗？'],
+    ['defend','可我都跟你说晚安了呀。你叫我，我总不能不理你吧。'],
+    ['pause','宝宝，等我吃两口饭再打给你吧。我现在有点儿不知道该说什么。'])
    case 'lease':return options(
-    ['apart','再续一年。周六我陪你找个你喜欢的地方。'],
-    ['joint',sent?'我还是想跟你住。咱们重新约一套，得有两间房。':'周六一起去看。有间屋能让我关上门，我就想搬。'],
-    ['trial','我想先续一个月。咱俩试着一起过几个工作日。'])
+    ['apart','我周六先给自己找间房。你陪我去吗？我一个人看，准得挑个最便宜的。'],
+    ['joint',sent?'我还想试试一起住。咱俩重新找个两居室，给你留间修照片的屋子，行吗？':'周六陪我去看一眼吧。那间小屋归你，门一关我就不进去。'],
+    ['trial','要不先一起住几天？我另外短租一个月。万一我打呼噜，你还能把我撵回去。'])
    case 'door':return options(
-    ['stay',l==='joint'?'哎，等一下。新家还没钥匙呢，今晚先住我这儿好不好？':'哎，等一下。你今天能不能留下来呀？'],
-    ['hug','再抱我一下吧。抱完了，今晚我想自己睡。'],
-    ['wait','先不叫住他，看他会不会回头'])
+    ['stay',l==='joint'?'我知道还得等到月底才搬。可我今晚就想留下来，行吗？':'我刚才都走进来了，还在等你留我。今晚我能不走吗？'],
+    ['hug','我明早真得六点起。你再过来给我抱一下，我就走了。'],
+    ['wait','按住开门键，等她把「等一下」说完'])
    case 'verdict':return verdicts
-   default:throw Error(key)
+   default:throw Error('Unknown decision '+key)
   }
  }
  function pick(key,s,k,t=''){
-  if(k==='own'&&['open','echo','friday','door'].includes(key)&&t.trim())return {k,t:t.trim().slice(0,140)}
-  const option=choices(key,s).find(o=>o.k===k)
-  if(!option)throw Error('Invalid choice '+key+'/'+k)
-  return {...option}
+  if(k==='own'&&['open','booking','friday','door'].includes(key)&&t.trim())return {actor:role,k,t:t.trim().slice(0,140)}
+  const o=choices(key,s).find(x=>x.k===k)
+  if(!o)throw Error('Invalid choice '+key+'/'+k)
+  return {...o,actor:key==='verdict'?'本人':role}
  }
  function reaction(s){
   const {a}=facts(s)
-  return [A(s.open.t), ...({
-   ok:[N('阿时低头打了几个字。平时他逗你，顶多绷个两秒钟就得笑。'),N('你等了等。他没笑。')],
-   ask:[N('他把刚才给你看的照片收了起来。屏幕上只剩他的脸。'),N('上周五他问你是不是没那么想跟他说话了。那次你答得特别快。')],
-   wish:[N('说到「好久了」，他抬头看了一眼。'),N('上周日他要走，你抱着他，脸埋在他外套里。')],
-   own:[N('这一回你坐在床边，听见刚才那句从阿时那头传过来。')]
+  return [A(s.open.t),...({
+   ok:[N('你低头打了一行字。再抬头，她的脸离镜头近了好多。'),H('你都不问问我为什么呀？'),N('屏幕底下，「不好意思，周六我们就不去看了」还没发出去。')],
+   ask:[H('我没说不想跟你住呀。'),N('她坐了起来。'),H('你别这么看我。你一这样，我就又想说算了算了，搬吧。')],
+   wish:[H('那……那就搬呀。我跟房东说不续了。'),N('她低头去拿平板，袖口勾住了充电线。'),H('你把那套房再发我一遍。'),N('她答应得这么快。你那句「真的啊」却卡在了嘴边。')],
+   own:[N('小禾把手机扶稳。你等她说话，耳机里只有她拨弄充电线的声音。'),H('阿时，有件事我一直没跟你说。')]
   })[a]]
  }
- function first(s,original){
-  const {b,a}=facts(s)
-  const scene={
-   meet:[A('来呀。怎么啦？'),H('我以为你不高兴了。'),A('嗯，是有点儿。'),N('他把「周六不去看了」发给了中介。'),H('那你还来呀？'),A('来啊，宝宝。我都一个礼拜没抱你了。'),M('好，那我把这个时间给下一家了。'),N('他笑了一下。小禾想起上周五，视频快挂断的时候，他也是这样笑的。')],
-   why:original,
-   visit:[A('真的？'),H('嗯。看完去吃那家烤肉吧。'),A('好呀，宝宝。那我来接你。'),N('挂了电话，他把周六的地址发了过来。小禾点开房东的消息，又把键盘收起来。'),N('屏幕上还留着上周五的通话记录。又是那四十分钟。')],
-   last:[A('你说想自己待会儿那天？'),H('嗯。'),A('可后来是你叫住我的呀。'),H('我看你都不笑了。'),N('阿时张了张嘴。'),A('那天我还特高兴。我以为你又舍不得我了。')],
-   yes:[A('……你等会儿，先别回房东。'),H('怎么啦？'),A('刚刚你说不搬了，我挺难受的。你现在说搬，我怎么还是难受啊。'),N('她拇指搭在输入框边上。上周五也有过这么一回，话已经说出口，又把人叫住了。')],
-   space:[A('怕什么呀？'),H('有时候下班回来，我就想把门一关，谁也不理。'),A('连我也不想理啊？'),H('……嗯。'),N('阿时低下头。'),A('宝宝，你让我缓缓啊。我头一回听你这么说。'),N('小禾记得，上周五她也试过说自己想静一静。')],
-   tell:[A('好。你说，我听着。'),N('小禾把手机往枕头上一靠。她想起上周五，他在屏幕那边学她撒娇。')],
-   later:[A('嗯。那我先吃口饭。'),N('视频挂了。小禾翻到上周五他们打过的那通视频。那晚也说了晚安，后来又多聊了四十分钟。')],
-   own:[N('视频里短短地静了一下。小禾低头看见床边那只手机支架。上周五，她把它收起来过一次，后来又打开了。')]
-  }
-  return [H(s.echo.t),...(b==='own'&&a==='ok'?[N('阿时给中介的字还停在草稿里。')]:[]),...scene[b]]
- }
- function bridge(s){
-  const {b,byText}=facts(s)
-  return byText?['今晚 · 周四，刚挂完视频', b==='visit'?'阿时发来的看房地址下面，是一句「周六我到楼下喊你」。小禾点开了键盘。':'小禾点进跟阿时的聊天框。上面一条，是刚结束的通话。']:
-  ['回到今晚 · 周四，视频还在',({
-   why:'阿时还在等小禾回答。那晚是她叫住了他，他记得清清楚楚。',
-   meet:'中介已经收到了取消消息。阿时说周六还来。小禾又看了看他的笑。',
-   last:'阿时刚说，他以为那晚是她又舍不得挂了。',
-   yes:'阿时让她等等。房东还没有收到回复。',
-   space:'阿时抬起了头。小禾刚刚告诉他，有时候她想把门关起来，连他也不想理。',
-   tell:'阿时没有催她。他把电话拿近了一点。',
-   own:'小禾还在床边。刚刚那句话说完，她把手机又拿近了一点。'
-  })[b]]
+ function first(s){
+  const {a,sent,b}=facts(s)
+  const rows=[A(s.booking.t)]
+  if(sent)rows.push(N('你把取消预约的消息发了出去。'),M('好，那我把周六这个时间给下一家了。'),H('那……咱俩周六还见面吧？'),A('见啊。就算不看房也来啊。'),H('嗯。我怕你连我也不想看了。'))
+  else if(a==='ok')rows.push(N('你把中介的聊天框退了出去。那句话还在草稿里。'))
+  else rows.push(N('中介刚发来一条定位。你收起通知，没改周六的预约。'))
+  if(b==='hold'&&a==='ok')rows.push(H('你刚才说「好」，我还以为就我一个人紧张呢。'),N('她松开一直攥在手里的被角。'))
+  if(b==='hold'&&a==='wish')rows.push(H('你别笑我啊。刚刚你说盼了好久，我真准备去回房东了。'),N('她把平板扣回了床上。'))
+  rows.push(H('上礼拜五，有一会儿我就在想，搬过去以后怎么办啊。'),A('……礼拜五？'),H('就你学我撒娇那天。你记得我要挂电话吗？'),N('当然记得。她后来还拉着你聊了四十分钟。'))
+  return rows
  }
  function friday(s){
-  const {f,b,byText}=facts(s)
-  const lines={
-   warm:[A('那我再叫一声？'),H('不要。'),A('啊？'),H('……刚才你要是不问，直接叫就好了。'),N('他真凑近了点。'),A('老婆。'),H('哎。'),A('那天你躲被子里，我还以为你没应我。')],
-   tired:[A(b==='last'?'原来你说怕，是从那会儿开始的。':'……我以为你又舍不得我了。'),H('我也舍不得。可我挂了以后，脑子里冒出来一句，总算能睡了。'),A('有点丢人。我那天睡前还把你那声「等一下」学了两遍。'),H('学我干吗？'),A('高兴呗。')],
-   check:[A('听见了呀。所以我跟你说晚安了。'),H('那后来呢？'),A('你又叫我，我就以为你改主意了。'),H('以后住在一块儿，我想一个人待会儿，我怎么跟你说啊？'),A('你就跟我说，你想自己待会儿啊。'),H('我那天就这么说的呀。')],
-   quiet:[H('你先去吃饭吧，等会儿又凉了。'),N(byText?'小禾把聊天框关了。那晚的事，没再往下说。':'这次谁都没再叫住谁。视频挂了。'),N('夜里十一点，阿时发来一张照片。'),A('吃上了。别笑。'),N('一碗泡面，两个荷包蛋。一个有黄，一个只剩圈白。'),H('黄呢？'),A('没忍住。')],
-   own:[N(byText?'消息发出去了。屏幕上闪过一次「对方正在输入」。':'小禾说完自己的话。阿时把筷子搁在饭盒上，没插话。')]
-  }
-  if(f==='quiet')return lines.quiet
-  let out=[H(s.friday.t),...lines[f]]
-  if(byText&&f==='warm')out=[H(s.friday.t),A('那我再叫一声？'),H('不要。'),H('……我打字说不要的时候，你可以先发过来。'),N('阿时发来一条一秒的语音。'),A('老婆。'),N('小禾摁着那条语音，又听了一遍。')]
-  if(f==='check')out.push(A('我那天是有点失望。可你说等一下，我总不能给你挂了吧。'),H('……我知道。'))
-  return out
+  const {f}=facts(s)
+  return [A(s.friday.t),...({
+   happy:[H('美什么呀？'),A('我刷牙的时候还在那儿学你。哎，等一下。'),N('她笑了一下，伸手摸了摸屏幕。'),H('我也挺开心的。听见你那个三明治拿第一的时候。'),H('可我挂了以后长长地松了口气。那一下我自己都吓了一跳。')],
+   askMore:[H('也没有。听你说三明治，我还真想知道谁给你投的票。'),N('她拿食指在被子上画了个小圈。'),H('后来你去倒水，说等我一下，我就想，哎，刚才怎么没趁机说拜拜。'),H('结果你回来头一句就是，宝宝，我跟你讲个特好笑的。'),A('……好笑吗？'),H('好笑啊。烦死了。')],
+   defend:[H('我知道。你都挥手了。'),N('她也抬起手，照着你那天的样子晃了两下。'),H('你要是说「不许挂」，我倒好说了。我就凶你，偏要挂！'),H('你什么都没说。就这么看着我。'),N('你这才发现，自己正隔着屏幕看她。她把手放了下来。')],
+   pause:[H('好。你先吃吧。'),N('你把饭盒揭开。一双筷子掰成了一粗一细。'),N('吃到一半，手机亮了。'),H('我刚打了个「你是不是生气了」。'),H('又删了。你吃完记得打回来啊。')],
+   own:[N('你说完，楼道的灯灭了。你跺了下脚，又亮了。'),H('阿时，我想把那晚的事说完。'),H('挂了以后，我把手机扣在枕头底下了。我怕它再响。')]
+  })[f]]
  }
  function sundayLead(s){
-  const {f,byText}=facts(s)
-  const first=f==='quiet'?['第二天 · 周五午休','阿时没再问那通睡前视频。午休时，他发来一张周日聊天的截屏。']:
-   byText?['周四夜里 · 还是这个聊天框','阿时往上翻了翻，引用了小禾四天前发的那条消息。']:
-   ['今晚 · 电话那头',({warm:'阿时还在笑。他想了想，翻出小禾礼拜天发的那张小狗表情。',tired:'他有一会儿没说话。再开口的时候，声音低了一点。',check:'阿时低头，那双一次性筷子已经叫他掰开了，塑料袋还套在外面。',own:'楼道里有人经过。过了一会儿，阿时翻出了周日的聊天记录。'})[f]]
-  return {time:first[0],lines:[N(first[1]),A('礼拜天，你还让我去问房租呢。'),A('我送你回去那会儿，我往后退一步，你就跟着挪一步。'),H('我能不能说件挺丢人的事儿？'),A('嗯。'),H('那天你说要上楼陪我挑照片。我当时特别希望你赶紧走。'),A('……你那会儿还扒着我呢。')]}
+  const {f}=facts(s)
+  const follow={
+   happy:[H('你那天叫我老婆的时候，我还想，明天就搬过去算了。')],
+   askMore:[H('我那天其实想过，以后咱们住一起，总不能一晚上倒八杯水吧。')],
+   defend:[H('我刚才还在想，实在不行就搬吧。看你这样，我又舍不得了。')],
+   pause:[N('你吃完回拨，响了半声就接通了。'),H('吃饱了？'),A('嗯。筷子掰歪了，一直夹不上来。'),H('笨。我差点就打过去陪你吃了。'),N('她把手机靠回枕头上。'),H('刚才等你那一会儿，我才想明白我怕什么。')],
+   own:[H('可要说我不想搬，礼拜天那套房还是我先看上的。')]
+  }
+  return [...follow[f],H('以后住一块儿，我想一个人待会儿，我怎么跟你说呀？'),N('你想说，那你就跟我说，你想一个人待会儿。'),N('话到嘴边，你想起来了。上周五，她就是这么说的。'),H('还有礼拜天，送我到楼下那回。你以为我想让你上楼吧？')]
  }
  function sundayReturn(s){
-  const {delayed,byText,f,b,sent,agreed,draft}=facts(s)
-  const text=delayed||byText
-  const time=delayed?'回到周五午休 · 微信':text?'回到周四夜里 · 微信':'回到周四晚上 · 还是那通视频'
-  const lines=[A('你还发了个小狗转圈的表情。'),H('我那天真想去看。'),A('我没听懂。你都巴不得我赶紧走了。'),N('小禾拿指甲刮了会儿手机壳翘起来的边。'),H('我就想在楼下再抱你一会儿。然后我自己上楼，关上门，想干吗干吗。那天我一个人在家，特别开心。')]
-  if(f==='tired')lines.push(A('那我上楼陪你，你是不是又得撑着陪我说话？'),H('可能吧。但在楼下多抱那会儿，我是真想。'))
-  if(f==='warm')lines.push(A('那要是跟那天一样，我喊你老婆呢？'),H('我会答应呀。然后把你关外头。'),A('……行。那我在门外头应一声。'))
-  if(f==='check')lines.push(A('我试试啊。你说再抱会儿，那我就先抱着。上楼得另问一句。'),H('你那天问了。我没好意思说不想。'))
-  if(f==='quiet')lines.push(A('我昨天差点去找你。'),H('那你怎么没来？'),A('你让我去吃饭。我想着，万一你是真想让我去吃饭呢。'))
-  if(!text)lines.push(N('他没接话。她忍不住又去看他的脸。'),H('你看，我一说完这个，我就又想赶紧说点什么逗你笑了。'),A('那你先别逗我。'),A('我得想想。'),N('他把镜头一转。单位的消防楼梯，膝盖上搁着一盒还没揭盖的饭。'))
-  else lines.push(N('阿时那边隔了两分钟，发来一张办公室的奶茶订单。'))
-  lines.push(A((delayed?'昨天':'今天')+'谈下来我就跟办公室那几个说，我房租省了三百，我请奶茶。'),H('几个人啊？'),A('九个。'),A('你想笑你就笑。我自己算到第七杯也有点后悔了。'),N('她笑了一下，眼泪也下来了。'))
-  if(sent)lines.push(A('中介刚说，那套已经被别人订了。周六我还是来。'))
-  else if(draft)lines.push(A('那个……我刚才打了字，没发。周六还能去看。'.replace('刚才',delayed?'昨天':'刚才')))
-  else if(agreed)lines.push(A('说好周六我来接你。你还想去看那套吗？'))
-  else if(b==='yes')lines.push(A('刚才那句一起住，咱俩先都缓缓。你别光看我脸色。'.replace('刚才',delayed?'昨天':'刚才')))
-  else if(b==='space')lines.push(A('你说想关门那事，我得看看那套房里还有没有另一间屋。'))
-  else lines.push(A('周六看房的时间还留着。咱俩怎么说？'))
-  return {time,lines}
+  const {a,f}=facts(s)
+  const rows=[H('你说上楼陪我挑照片那会儿，我想的是，你可千万别上来呀。'),A('你还抱着我呢。我退一步，你往前挪一步。'),H('我就想在楼下多抱你一会儿嘛。'),N('她把脸埋进抱枕，隔了一会儿，又露出一双眼睛。'),H('后来我一个人坐在地上吃了整盒冰西瓜。特开心。'),H('收到你发的露台，我也特开心。')]
+  if(f==='pause')rows.push(H('跟今晚有点像。你去吃饭，我也想你打回来。'))
+  if(f==='askMore')rows.push(H('你刚才问我是不是一直想挂。那天在楼下也一样，我是想再抱会儿，也想回家。'))
+  if(a==='wish')rows.push(H('你刚才说盼了好久。我也盼呀。床头灯我都挑了两盏了。'))
+  if(a==='ask')rows.push(H('你问我是不是不想跟你住了。我到现在也不知道该点头还是摇头。'))
+  rows.push(N('同事从楼梯上探了个头。「阿时，我那杯少冰啊！」'),H('什么少冰？'),A('我把房租砍下来三百，跟办公室那帮人说，我请奶茶。'),H('几个人呀？'),A('九个。'),H('……那你还剩多少钱？'),A('你想笑就笑。我自己算到第七杯也有点后悔了。'),N('她笑出了声。笑着笑着，拿袖子在眼睛底下抹了一下。'))
+  return rows
  }
  function plan(s){
-  const {l,sent,draft,byText,delayed}=facts(s)
-  const lead=[H(s.lease.t)]
-  if(s.lease.note)lead.push(H(s.lease.note))
-  const cancel=sent?[]:[N(draft?'阿时重新打开给中介的草稿，补上一句「麻烦你了」，发了出去。':'阿时给中介回了消息，取消了周六那套带露台的房。')]
+  const {l,sent,draft}=facts(s)
+  const lead=[A(s.lease.t)]
+  if(s.lease.note)lead.push(A(s.lease.note))
+  const cancel=sent?[]:[N(draft?'你翻出给中介的草稿，补上「麻烦你了」，这才按下发送。':'你给中介发了消息，取消了周六那套带露台的房。')]
   const result={
-   apart:[A('那套带露台的，我一个人不够钱租。'),H('我知道。咱们重新看。'),...cancel,N('小禾回复了房东，约好下周三签一年的续约。'),A('那我周六去接你？'),H('好呀。你想住哪片儿？'),A('……我还真没想过。')],
-   joint:[...(sent?[A('我问了。原来那套租掉了，隔壁小区有个两居室，没露台。'),H('给我看看。'),M('周六下午两点，西门见。')]:
-     [A('小房间那张床得搬出去。我问问能不能搬。'),M('可以搬。周六按原来的时间，我来开门。')]),
-     A('那你先别退房。咱们看完了，俩人都喜欢再签。'),H('好。'),N('小禾跟房东约好周三前给准话。')],
-   trial:[A('我这个房间月底得腾给老陶他弟。'),H('我知道。你搬几个箱子来。大件先别搬，行不行？'),A('我问问短租。今晚我可不敢再请奶茶了。'),...cancel,D('一个月可以，按整月算。'),N('阿时订了一个月的短租房。试住那几晚，谁想回去睡，都有地方。')]
+   apart:[H('陪你啊。先说好，没窗户的咱们不看。'),N('她低头回了条消息，接着把截图发给你。'),H('跟房东说好了，周三签。我续一年。'),...cancel,H('你想住哪儿？'),N('你点开地图。最近收藏的十几套，都是从她店里往外找的。')],
+   joint:[H('那要是我在里面待一晚上呢？'),N('你还没来得及接，她自己又笑了。'),H('我想先看看那扇门。周六咱俩一起去，先别交钱，好不好？'),
+     ...(sent?[N('你重新问中介。'),M('原来那套已经订出去了。隔壁小区有个两居室，没露台。周六两点能看。'),H('行呀。厨房比刚才那个大。')]:[M('次卧那张床可以搬走。周六按原来的时间，我来开门。')]),
+     H('我跟房东说一声，周三前给他准话。')],
+   trial:[H('你还知道自己打呼噜啊！'),N('她打了个电话，又拨了回来。'),H('房东说能续一个月。可你也租一个月，咱们得付两份钱。'),N('你把短租的报价发给她。她把计算器凑到了镜头跟前。'),H('这个月咱俩得自己做饭了。'),...cancel,N('你订下了短租房。她续了一个月，你们约好先在她家一起住三个晚上。')]
   }
-  return [...lead,...result[l],N(delayed||byText?'聊天框里多了一条周六的约定。':'两个人说了晚安。这天晚上，谁都没有再叫住谁。')]
+  return [...lead,...result[l],N('楼道里暗了下来。耳机里传来她的声音。'),H('阿时，你跺下脚。我想再看你一眼。')]
  }
  function saturday(s){
-  const {l,sent,b}=facts(s)
-  const intro=({meet:'阿时像说好的那样来了，隔着器材包把小禾抱了个满怀。',why:'阿时到的时候，小禾还在给他发消息。他从背后念出来：「你到哪儿啦？」',visit:'阿时按约来接她。他把烤肉店的号也取了。',last:'阿时到楼下先发了条语音。「我可以上去吗？还是楼下等你？」',yes:'小禾一见他，先说「这回你等我把话说完啊」。他在嘴上做了个拉拉链的动作。',space:'阿时见到她，拎起包。「今天我负责看看门关不关得严。」'})[b]||'周六，两个人碰了面。'
-  if(l==='apart')return {time:'周六下午 · 给阿时找房',rows:[N(intro),N('他们看的第三间是合租次卧，离阿时上班的地方近，窗外有一棵大树。出来后，他又折回去问那张书桌能不能留下。他那艘买了半年没拆的船模，终于有地方拼了。'),N('两个人坐在人行道边吃雪糕。'),A('我还以为咱俩第一次一起看房，得在里头争半天。'),H('争什么？'),A('床靠哪边啊。你不是非得挨着窗睡吗？'),H('我什么时候说过？'),A('你发我那二十几张图。哪张床没挨着窗？'),N('她把蛋筒捏扁了。他伸手在她手底下接住一大块碎渣。'),H('我也有点难过。那天跟你说完，我把那套房又看了好几遍。'),A('别给我看啊。我好不容易才觉得这棵树也挺好。'),N('她挪过去，挨着他坐。没再掏手机。'),N('到了周三，小禾续了一年。阿时签了有树的那间。')]}
-  if(l==='joint')return {time:'周六下午 · '+(sent?'重新约的两居室':'那套带露台的房子'),rows:[N(intro),N(sent?'原来那套已经租掉了。这套没露台，厨房倒是大了一倍。小禾推开次卧，窗正对着一棵开花的树。':'两人进门，谁也没往露台去。阿时直奔次卧，小禾跟在他后面。'),A('你把门关上。'),H('干吗？'),N('关上门，外头的阿时喊了一句。她没听清，开门问他。'),A('我说，你能听见我讲话吗？'),H('听不见。'),A('那就好。'),N('他在笑。小禾把门又关上。'),H('阿时！'),A('哎！'),H('你怎么听得见啊？'),A('我耳朵贴门上呢。'),N('小禾把门一拉，他差点整个人栽进来。'),H('就它吧？'),A('嗯，回头我把船模放客厅。那屋你修照片用。'),N('周三，两个人签了这套房。小禾不再续租。月底交钥匙，这阵子他们还各住各的。')]}
-  return {time:'周六 · 试住前，先搬一只箱子',rows:[N(intro),N('阿时带来一只登机箱。两个人说好，下周一到周三在小禾这儿试住。其他日子他住短租房，两边都多付一个月的房租。'),H('三天，你带这么多？'),N('箱子里躺着他睡了五年的枕头。旁边一小袋，三双袜子。'),A('我认床。'),H('你上次在我家沙发上打呼噜，楼下都听见了。'),A('那是我有礼貌。'),N('周三早上，小禾起床时厨房门关着。阿时蹲在里面，用手摁着豆浆机。'),A('它不是写着静音吗？'),H('你摁着它，它就不响啦？'),N('她靠在门口笑了半天。试住的第三天，他们决定先把这一个月住完。下个月签不签长租，还没定。')]}
+  const {l,sent}=facts(s)
+  const intro=sent?'你照约定到了她家楼下。她一把抱住你。「我那天真怕你连我也不想见了。」':'你到楼下的时候，手机震了一下。小禾正背对着你发消息。你凑过去，贴着她耳朵念出来。「宝宝，你到哪儿啦？」'
+  if(l==='apart')return {time:'周六下午 · 给自己找房',rows:[N(intro),N('你们看的第三间是合租次卧，离你上班的地方近，窗外有一棵大树。出来后，你又折回去问那张书桌能不能留下。你那艘买了半年没拆的船模，终于有地方拼了。'),N('两个人坐在人行道边吃雪糕。'),A('我还以为咱俩第一次一起看房，得在里头争半天。'),H('争什么？'),A('床靠哪边啊。你不是非得挨着窗睡吗？'),H('我什么时候说过？'),A('你发我那二十几张图。哪张床没挨着窗？'),N('她把蛋筒捏扁了。你伸手在她手底下接住一大块碎渣。'),H('我也有点难过。那天跟你说完，我把那套房又看了好几遍。'),A('别给我看啊。我好不容易才觉得这棵树也挺好。'),N('她挪过去，挨着你坐。没再掏手机。'),N('到了周三，小禾续了一年。你签了有树的那间。')]}
+  if(l==='joint')return {time:'周六下午 · '+(sent?'重新约的两居室':'那套带露台的房子'),rows:[N(intro),N(sent?'原来那套已经租掉了。这套没露台，厨房倒是大了一倍。小禾推开次卧，窗正对着一棵开花的树。':'两人进门，谁也没往露台去。你直奔次卧，小禾跟在你后面。'),A('你把门关上。'),H('干吗？'),N('门一合上，你隔着门喊了一句。她探出头。「啊？你说什么？」'),A('我说，你能听见我讲话吗？'),H('听不见。'),A('那就好。'),N('小禾瞪了你一眼，把门又关上。'),H('阿时！'),A('哎！'),H('你怎么听得见啊？'),A('我耳朵贴门上呢。'),N('小禾把门一拉，你差点整个人栽进来。'),H('就它吧？'),A('嗯，回头我把船模放客厅。那屋你修照片用。'),N('周三，两个人签了这套房。小禾不再续租。月底交钥匙，这阵子你们还各住各的。')]}
+  return {time:'周六 · 试住前，先搬一只箱子',rows:[N(intro),N('你带来一只登机箱。两个人说好，下周一到周三在小禾这儿试住。其他日子你住短租房，这个月要付两份房租。'),H('三天，你带这么多？'),N('箱子里躺着你睡了五年的枕头。旁边一小袋，三双袜子。'),A('我认床。'),H('你上次在我家沙发上打呼噜，楼下都听见了。'),A('那是我有礼貌。'),N('周三早上，你蹲在厨房里，用两只手摁着豆浆机。门开了。小禾头发翘着，睡眼惺忪地看着你。'),A('它不是写着静音吗？'),H('你摁着它，它就不响啦？'),N('她靠在门口笑了半天。试住的第三天，你们决定先把这一个月住完。下个月签不签长租，还没定。')]}
  }
  function threshold(s){
   const {l,f}=facts(s)
-  const place=({apart:'再过几天，阿时就搬去那间窗外有树的房子了。',joint:'新家的钥匙还没拿到。这几天，他们仍然要在这儿告别。',trial:'试住的三个晚上已经过去。阿时今晚原本要回短租房。'})[l]
-  const call=({warm:[A('老婆。'),N('这次没有屏幕，也没有被子给她躲。'),H('……干吗。'),A('这回离得近，听得可清楚了。')],tired:[A('我刚刚想问能不能留下。'),H('那你怎么没问？'),A('想起你说挂了以后松了口气。我有点怕你又看我脸色。')],check:[A('我这回先问一句啊。你想我留下，还是想再抱一会儿？')],quiet:[N('像上次让他去吃饭那样，两个人都停了一下。阿时按着开门键，等了几秒。')],own:[N('阿时按着开门键。他没迈出来，门也没合上。')]})[f]
-  return [...call,N(place)]
+  const place={apart:'你明早六点得起，去老陶车上取书，搬到那间窗外有树的房间。',joint:'月底才交新家的钥匙。明早六点，你得去老陶车上搬书。',trial:'带来的枕头还在她家。你原本打算今晚回短租房，明早六点去搬书。'}[l]
+  return [N('她把照片放大，又把手机举给你看。玻璃上有个小小的你，笑得跟那张入职照上一模一样。'),H('好吧，给你留着。'),N(place),N('你倒着退进电梯，手刚从开门键上松开。'),H('哎，等一下。'),N(({
+   happy:'跟那晚你刷牙时学的，连尾音都一样。这一次你没敢先笑。',
+   askMore:'上次她说到那四十分钟，说你去倒水的时候，她差点就跟你道了晚安。现在她又叫住了你。',
+   defend:'「你就这么看着我。」你想起她在视频里学你的样子。电梯门上，映着你自己绷得紧紧的嘴角。',
+   pause:'那晚你说吃完再打过去。她等了你一顿饭的工夫，半声铃响就接了。眼下，电梯门正慢慢往里合。',
+   own:'上回她说这四个字，你把手机重新架好，又聊了四十分钟。'
+  })[f])]
  }
  function ending(s){
-  const {l,f,e}=facts(s)
-  const speak=e==='wait'?[]:[H(s.door.t)]
-  const reply={
-   stay:[A('我明早六点就要起来。'),H('嗯。我知道。'),A('我闹钟一响，你又得嫌我吵。'),H('那我就把你往床底下踹。'),N('门快合上的时候，他一步跨了出来。'),A('那今晚我睡窗户那边啊？'),H('我要挨着窗。'),A(l==='apart'?'你看！我就说吧！':l==='trial'?'我那个枕头还在吧？':'那新家也给你留窗边。'),N('这回，电梯里没人了。')],
-   hug:[N('阿时出来了。两个人抱到下一趟电梯上来。'),A('行了，这趟得走了啊。'),H('嗯。'),A('你得先松手。'),H('你低头看看是谁没松。'),N('他低头。两只手都在她腰上。'),N('这一回，小禾真的一个人进了门。手机亮了。'),A('我承认，是我。')],
-   wait:f==='check'||f==='tired'?[N('小禾没叫住他。阿时松开了手。门合上了。'),N('她进了屋。手机在掌心振了一下。'),A('我刚才是不是走得太快了？'),N('电梯停在一楼。他在等回复。')]:
-      [N('门将要合上，阿时自己伸手拦了一下。'),A(f==='warm'?'老婆，我是不是还欠你一个晚安吻？':'我能不能再抱一下再走？'),N('小禾点点头。阿时折回来，抱了好一会儿，才又按了下楼键。')],
-   own:[N('她说完，电梯在这一层多停了一会儿。'),N('阿时的手还按在开门键上。故事停在他回答之前。')]
+  const {l,e,f}=facts(s)
+  const bed=l==='apart'?'你看！我就说你要挨着窗睡吧。':l==='trial'?'我那个枕头还在吧？':'行，那新家也给你留窗边。'
+  const invite=[H('你今晚能不能留下来呀？'),N('你愣了一下。门又开始往中间合。她伸出手，也去按外面的键。'),H('你先出来嘛，我不想隔着电梯跟你说。'),N('你迈了出来。')]
+  if(e==='own')return [A(s.door.t),N('你的话说完了。她往前走了一步，伸手按住外面的开门键。'),H('等一下，我也有句话想跟你说。'),N('门又开了。她还牵着你的手。')]
+  if(e==='hug')return [A(s.door.t),H('才一下啊？'),N('你跨了出来。她把额头往你肩窝里蹭了蹭。'),H(f==='happy'?'你学我那声「等一下」，学错了。':f==='defend'?'你有点不高兴啊？':'你怎么还不松手啊？'),...(
+   f==='happy'?[A('那你教教我。'),H('哎，等一下嘛。'),N('她在你耳边，真的拖长了那个「嘛」。')]:
+   f==='defend'?[A('嗯。明早怎么就得六点起呢。'),N('她笑了。你肩头的衣服皱成一小团。')]:
+   [A('你低头看看。'),N('她的手还攥着你腰上的衣服。'),H('……那你等我先松。')]),
+   N('下一趟电梯到了。这回她送你进去，自己站在门外。'),H('到家跟我说一声啊。')]
+  if(e==='stay'){
+   if(f==='defend'||f==='askMore')return [A(s.door.t),N('她张了张嘴。你听见电梯响了一声。'),H(f==='defend'?'我刚差点又说好。你先别难过啊。':'那天你问我，什么时候就想说晚安了。'),H('我今晚想自己睡。'),N('她往前挪了一步，拉过你的手。'),H('叫住你，是还想亲你一下。你低点头。'),N('你低下头。她亲了亲你的脸。电梯往下走，你看见镜子里的自己还弯着腰。')]
+   return [A(s.door.t),H('我都等你问一路了。又怕你说，明早六点得起。'),A('你能起来吗？'),H('我又没说我要起。'),N('你一步跨了出来。'),A('那我睡窗户那边。'),H('我要挨着窗！'),A(bed),N('这回，电梯里没人了。')]
   }
-  return [...speak,...reply[e]]
+  const wait=[N('你按住开门键。她低头抠了两下手机壳。你没催她。')]
+  if(f==='happy'||f==='pause')return [...wait,...invite,H(f==='happy'?'这回真是我舍不得你了。':'你要是想回去也行。像那晚一样，到家打给我。'),N('她把门推开了。你还没说今晚住哪儿。')]
+  if(f==='askMore')return [...wait,H('你上回问我，什么时候想说晚安。'),H('我今天想好啦。再亲一下就说。'),N('她踮脚亲了你一下。耳朵蹭到你下巴。'),H('晚安，阿时。'),N('她先松开你。电梯往下走了。')]
+  return [...wait,H('你别这么严肃呀。我就是……'),N('她忽然把手机转过来。那张照片已经换成了锁屏。'),H('给你看。没裁。'),N('电梯到一楼，你手机上也收到了那张照片。')]
  }
- return {facts,options,choices,pick,keys,verdicts,first,reaction,bridge,friday,sundayLead,sundayReturn,plan,saturday,threshold,ending}
+ return {role,keys,facts,choices,pick,verdicts,reaction,first,friday,sundayLead,sundayReturn,plan,saturday,threshold,ending}
 })()
 
 ;
-// A receipt of the five actions, not a profile. Never hand the export renderer
-// a diary, a personal sentence, or an interpretation of one.
+// Describe only the selected actions. The other character's response belongs to
+// the outcome, and unscripted text is never assigned an intent.
 const Letter=(()=>{
- function findings(s){
-  const {f,l,e,b,a,sent}=Season.facts(s)
-  const echo=({
-   meet:'你替阿时说要取消看房，换到小禾那边，你马上问的是「你还来吗」。他答应照常见面。看房和见面，第一次成了两件事。',
-   why:'你替阿时回了「好」。换到小禾这边，你要听的却是他再问一句。就这么一问，才知道他已经把「我想」听成了「我决定了」。',
-   visit:'你让阿时问她还想不想同住。换到小禾这边，你先约了周六去看。那一晚，你们定下了见面的时间，住不住还没定。',
-   last:'你问的是「不想跟我住了？」。换到小禾这边，你讲起那通电话。阿时记得你又叫住他，小禾记得他没在笑。',
-   yes:'你替阿时说等了好久，换到小禾这边，立刻答应了同住。先让你等等的，反而是刚说很盼望的那个人。',
-   space:'你让两个人都说了「盼」。第二次，你多说了一句「怕」。阿时这才听见，有些晚上她连他也不想理。',
-   tell:'开头是你自己写的。换到小禾一边，你提出要讲讲续租的原因。阿时停下来听。',
-   later:'你给阿时写了开头。换到小禾这边，你说还没想好怎么说。那通视频就停在这里。',
-   own:'换到小禾这边，你听见自己给阿时的那句话，又亲自写了回复。这两句话的意思，留给你自己判断。'
-  })[b]
-  const plans=({
-   apart:({meet:'那天你问他周六来不来。后来你还是选了分开住，也真的陪他去找了房。',yes:'你先答应一起住，后来把自己的租约续了一年。你改了主意，也陪他跑了三间房。',visit:'你们曾说好去看两个人的家。到了周六，陪在他身边的还是你，看的却是他一个人的房。',why:'开头说要取消时，消息没有发。你确定要续一年以后，那条草稿才真的送到中介手里。'})[b]||'你说想再住一年，也答应陪他找房。周六两个人看了三间房，周三各自签了约。',
-   joint:sent?'第一集取消的那套已经租出去了。后来你提出重新找房。两个人签了另一套，没露台，留了间可以关门的房间。':({why:'第一集那条消息只打了字，没有发。你后来选了去看，周六依然进得了那扇门。',visit:'你说周六去看看，他答应来接。后来你们真去了，先试了次卧的门，才一起签约。',space:'你先说了想一个人关上门，后来又选了同住。两个人看房时先试的，就是那扇门。'})[b]||'你选择先看房，再决定。两个人把小屋留给她修照片，签下了带露台的房子。',
-   trial:'你把原来的「再续一年」改成了一个月。两人一起过了三个工作日，仍留着两处住处，也多付了一份房租。'
-  })[l]
-  let idea
-  if(f==='quiet'&&e==='wait')idea=['有两次，你都把下一句留给了对方。','那晚，你没再提多聊的四十分钟。到电梯口，你又没有叫住他。头一次他发来泡面的照片，第二次他自己拦了门。','两次安静之后，先有了声响的都是他那边。']
-  else if(f==='check'&&e==='wait')idea=['你问过他听见了什么，这次却没接他的问题。','你问他那晚把「想自己待会儿」听成什么。到电梯口，他问你想让他留下还是抱一下。你没有接话，他到了一楼又发来消息。','这一次，隔在问和答之间的是一趟电梯。']
-  else if(f==='tired'&&e==='hug')idea=['同样想独处，这回你在分别前就说了。','那通电话，你们又聊了四十分钟。过了六天，你才告诉他挂断后松了口气。这次还在门口，你就把想抱他和想独睡一起说了。','上次是挂断以后才松的那口气，这次是在抱他以前就说完的话。']
-  else if(f==='tired'&&e==='stay')idea=['上次挂掉电话会松口气，这次你亲口留他。','他记住了你那晚的疲惫，在电梯口犹豫着没敢问。你这次主动说想让他留下。他跨出了电梯。','知道你有时想独处，还得听你今天怎么说。']
-  else if(f==='warm'&&e==='stay')idea=['你把两次想靠近，都说给他听了。','你告诉他，听到那声「老婆」有多想搬去一起住。到了门口，你又开口留他过夜。这回他真的走了出来。','同一个人，第一次隔着屏幕，第二次就在门口。']
-  else if(f==='warm'&&e==='hug')idea=['想搬过去的那一刻，和想独睡的这一晚。','你先告诉他，有一刻真想马上搬过去。门口他又叫了一声「老婆」。你要了一个拥抱，今晚仍然自己睡。','一句「再抱一下」，也可以是一场好好的告别。']
-  else if(f==='quiet'&&e==='stay')idea=['上一次先停了，这一次你叫住了他。','你把那四十分钟留在心里，让他先去吃饭。这一晚，在门要合上的时候，你开口请他留下。','一句「等一下」，这回有了清清楚楚的下文。']
-  else if(f==='quiet'&&e==='hug')idea=['上次没继续讲，这次把两句话放到了一起。','那一晚你没再讲起挂断电话后的感受。到门口，你把「再抱我一下」和「我想自己睡」放进了同一句话里。','门关上以前，他听见了拥抱，也听见了晚安。']
-  else if(f==='check'&&e==='hug')idea=['你问过他怎么听，这一次他也问了你。','你问他当初怎样理解「想自己待会儿」。到了门口，他也把两种可能问了出来。你选了拥抱，然后独自进门。','这一次，「抱一下」说到了抱完以后。']
-  else if(f==='check'&&e==='stay')idea=['先是你问他，后来是他问你。','你问过他那晚怎么理解你的话。这回他在电梯口也问了，是想留下还是再抱一会儿。你当场说了想让他留下。','两个人各问了一次，没人得用上周五替今晚作答。']
-  else if(f==='tired'&&e==='wait')idea=['你说出了上次的疲惫，这一次没有开口挽留。','你告诉他挂断后松了口气。这次他说怕你又看他脸色。你等他先开口，他到一楼才问，自己是不是走得太快。','他记住了上次，却还不知道今晚。']
-  else if(f==='warm'&&e==='wait')idea=['上次你提起那声「老婆」，这次他先开了口。','你说起那次想立刻搬过去的心情。到门口你没叫住他，他自己拦住电梯门，问是不是还欠你一个晚安吻。','从屏幕那边，到电梯门口，他还记得那声称呼。']
-  else if(e==='own')idea=['有一句话，留在门合上以前。','最后一刻，你用了自己的话。故事停在阿时回答之前。把开头和最后一句放在一起读，那中间是你亲手做出的住房安排。','你说完了，暂时还不知道他会怎么接。']
-  else if(e==='hug')idea=['你说了想抱他，也说了想自己睡。','上周五的事由你自己措辞。到了门口，你把想抱多久和今晚怎么过，一起说给他听了。','再抱一会儿，就在今晚好好告别。']
-  else if(e==='stay')idea=['你在电梯门合上以前，叫住了他。','你用自己的话谈起了那晚的电话。到了门口，你直接问他能不能留下，他从电梯里走了出来。','那句「等一下」说完，电梯里空了。']
-  else idea=['这次你等他先开口。','谈起上周五时，你写下自己的话。在电梯口，你没有先叫住他。他自己伸手拦住门，问能不能再抱一下。','门要合上时，先伸手的人是他。']
-  if(l==='apart'&&e==='stay')idea=['你选了各自住，也开口留他过夜。',idea[1],'一年怎么住，和今晚想不想抱着他睡，你给了两个答案。']
-  if(l==='joint'&&e==='hug')idea=['你选了住在一起，也说了今晚想一个人睡。',idea[1],'你们一起挑了房子，也给彼此留了一扇能关上的门。']
-  // Compare the player's own actions, even when a later one cuts against
-  // the first impression. No label is inferred from a freely written line.
-  if(b==='why'&&f==='check'&&e==='wait')idea=['开头你等他多问一句。等他真的问了，你没马上答。','听到自己那句「好」，你反问他，怎么不问问为什么。后来你又问他，那晚听懂了多少。到了门口，他问「留下，还是再抱一会儿」，你等他先回头。他到了一楼，又给你发了消息。','你们都想多听对方说一句。中间隔了一趟电梯。']
-  if(b==='meet'&&e==='wait')idea=['有两次，你都在等他往回走。','听见他说要取消看房，你当场问「那你周六还来找我吗？」他答应了，也来了。到了电梯口，你想看看他会不会回头。这次你没出声。'+(['check','tired'].includes(f)?'门合上了，等来的是他从一楼发来的消息。':'门快合上时，是他先伸了手。'),'周四有一句「你还来吗」。星期天，你把这一句留在了门口。']
-  if(b==='space'&&l==='joint'&&e==='hug')idea=['想跟他住，想自己待着。你把这两件事都说了。','第一次，你先说了「我也盼」，才说「我又有点怕」。看房前你说具体了，得有间屋能关门。到分别时，你没有等到明天才解释，直接说了想再抱一下，今晚自己睡。','说到后来，连一个拥抱要停在哪里，他也听得见。']
-  return {echo,plans,idea}
- }
- const concise=(s)=>{
-  const {a,b,f,e,sent,draft,agreed,l,byText}=Season.facts(s)
-  const first=sent?'中介收到取消消息。两人约好周六照常见。':draft?'阿时打了字，没按发送。看房的时间还留着。':agreed?'约好周六一起去看，暂时没给房东答复。':b==='last'?'他以为她又舍不得挂。':b==='yes'?'阿时让她先别回房东。':b==='space'?'他知道她也有想独处的时候。':b==='later'?'两人结束了视频，改用微信联系。':b==='tell'?'阿时停下来听她说。':'这段对话保留了你自己的说法。'
-  const second=({warm:byText?'阿时发来一秒的语音。小禾把那声「老婆」听了两遍。':'阿时又叫了一声「老婆」，这次她应了。',check:'他听到了想独处，也把后来的挽留听成改了主意。',tired:'他听到她挂断后松了一口气。',quiet:'当晚没再谈那四十分钟，第二天才接着聊房租。',own:'这一次你用了自己的话。'})[f]
-  const third=({apart:'周三各自签约，阿时住进了窗外有树的那间。',joint:sent?'原来的房子已被订走。两人签了另一套两居室。':'两人签下带露台的房子，次卧留给小禾修照片。',trial:'一起试住了三个工作日，两边各留了一个月。'})[l]
-  const fourth=({stay:'阿时从电梯里出来，今晚留下了。',hug:'两人又抱了一次。小禾一个人进了门。',wait:f==='tired'||f==='check'?'他到了一楼，发消息问自己是不是走得太快。':'他先拦住了电梯门，又抱了她一次才走。',own:'门还开着，故事停在阿时回答之前。'})[e]
+ function observed(s){
+  const {a,b,f,l,e,sent,draft}=Season.facts(s)
+  const first=sent?'你把取消消息发给了中介，周六的时段让给了下一家。':draft?'取消消息留在草稿里。周六的预约还在。':'你保留了周六的看房预约。'
+  const second={
+   happy:'小禾说，听见三明治拿第一她很开心，挂了电话却松了口气。',
+   askMore:'她说看你去倒水时想过挂断，也说你后来讲的事很好笑。',
+   defend:'她说记得你已经挥了手，又学了一遍你那晚看她的样子。',
+   pause:'她发来消息让你吃完记得打回来。你回拨时，响了半声她就接了。',
+   own:'你用了自己的话。小禾又讲起了挂电话之后的事。'
+  }[f]
+  const third={apart:'你签下了窗外有树的那间房。小禾续了一年。',joint:sent?'原来的房子已被订走。两人签下另一套两居室。':'两人签了带露台的房子，次卧留给小禾修照片。',trial:'两处房租都付了一个月。你们试住了三个晚上，长租还没定。'}[l]
+  const fourth={
+   stay:['defend','askMore'].includes(f)?'她说今晚想自己睡，踮脚亲了你。你下了楼。':'她也想让你留下来。你跨出电梯，今晚留在她家。',
+   hug:'你们抱到下一趟电梯到来。你下楼，她留在门口。',
+   wait:['happy','pause'].includes(f)?'她问你能不能留下。你走出了电梯，还没答应留宿。':f==='askMore'?'她说想亲一下再道晚安。你们吻别，你下了楼。':'她亮出手机锁屏。到一楼时，你也收到了那张没有裁掉你的照片。',
+   own:'你用了自己的话。她按住外面的开门键，后面的话还没说出口。'
+  }[e]
   return [first,second,third,fourth]
  }
- function closing(s){
-  const {e,f}=Season.facts(s)
-  const moment=e==='stay'?'叫住他，让他留下':e==='hug'?'抱过他，再自己进门':e==='wait'?'没有叫住他，等他先开口':'在门口用自己的话开口'
-  const other=f==='quiet'?'那晚先让他吃饭':f==='check'?'问清他当时听到了什么':f==='warm'?'说起那一声「老婆」':f==='tired'?'说出挂断后的那口气':'自己写下的那句话'
-  const given=s.verdict.k
-  return ({
-   yes:'把最后那次「'+moment+'」也放在里面看。哪一刻你特别想把这份相处留到生活里？',
-   mixed:'从「'+other+'」到「'+moment+'」，哪一刻很幸福，哪一刻最费力？也可以是同一刻。',
-   no:'从「'+other+'」到「'+moment+'」，如果只能重来一刻，你想停在哪儿？',
-   unsure:'你选了「还说不准」。回头读读「'+other+'」和「'+moment+'」这两段，有没有一句是你想重新说的？'
-  })[given]
+ function findings(s,out){
+  const {a,b,f,e,l,sent}=Season.facts(s)
+  const one={
+   ok:'你说了「好」，下一句就说要推掉看房。她追问的却是，你怎么不问她为什么。',
+   ask:'你问「是不是不想跟我住了」。她先说没有，又说你这样看她，她差点就答应搬了。',
+   wish:'你说自己盼了好久。她立刻说「那就搬呀」，还去拿了平板。那一刻，你们没谈她为什么想续租。',
+   own:'你用自己的话开的头。小禾接着说，有件事一直没告诉你。你写的那句话是什么意思，由你自己判断。'
+  }[a]
+  const next=b==='cancel'?'看房取消后，她又问你，周六还见不见。':b==='own'?'你自己接了下一句，没改预约。':a==='ok'?'你接着说了不敢问的原因。她这才说，刚才她也在紧张。':a==='ask'?'你把问题换成了「从什么时候开始」。她说起上周五。':a==='wish'?'你叫她先别忙着答应，问她刚才想说什么。她把平板扣了回去。':'你让她慢慢说，留着周六的预约。'
+  const plan={
+   apart:sent?'你推掉的是两个人一起看的房。周六你还是去了，跟她一起给自己找了住处。':'你起初留着两个人的预约。后来你问她愿不愿意陪你给自己找房，她答应了。那一套，这时才取消。',
+   joint:sent?'你先把看房推了，后来又提议一起住。房子没能等你们，周六你们在另一套两居室里，隔着门试了试说话能不能听见。':'周四你留着预约，又提议给她一间能关门的小屋。周六你们真的试了次卧那扇门，周三签了约。',
+   trial:'你提议先一起过几天，也给自己留一处住的地方。她拿计算器算给你看。你们多付了一份房租，换来了三个可以反悔的晚上。'
+  }[l]
+  let idea
+  if(e==='own')idea=['最后一句，你自己写了。','在门口，她又说了一次「哎，等一下」。你用自己的话接住了这一刻。她按住外面的开门键，还没把想说的话讲完。','在你说完以后，她也有一句话想让你听。']
+  else if(e==='wait'){
+   if(f==='askMore')idea=['有一次你追问了，有一次你等她自己说。','你问她那四十分钟里，是不是一直都想挂。她告诉你，有一刻想挂，后来也真的笑了。第二次听到「等一下」，你按住门。她自己说出了想亲一下，也说了晚安。','同一句「等一下」，这次只花了一个吻的时间。']
+   else if(f==='happy')idea=['这一次，「舍不得」是她亲口说的。','那晚你以为她又舍不得挂，还高兴了半宿。她告诉你，挂掉以后也松了口气。到了电梯口，你按住门等她。她这回说「真是我舍不得你了」。','上回的舍不得，是你猜的。这回是她说的。']
+   else if(f==='pause')idea=['有两次，你们都让对方等了一会儿。','在楼梯间，你说吃过饭会打回去。她等到了那通电话。在电梯口，你按住门等她。她问你能不能留下，又给你留了回家打电话的选择。','你说「等我吃完」，她记得你后来真的打了回来。']
+   else if(f==='defend')idea=['上次，你先解释了自己。这次，你先听完了。','听到那四十分钟，你说自己已经道过晚安。她学起你挥手的样子。到了门口，她又叫住你。你按住门没催她，她亮给你看的是那张锁屏。','门多开了几秒，你看见自己也在照片里。']
+   else idea=['她说「等一下」，你把门按住了。','聊到上周五时，你写下自己的话。电梯口，你没有替她把后半句接上。她把手机转过来，锁屏上还留着玻璃里的你。','你等来的，是一张连倒影也舍不得裁的照片。']
+  }else if(e==='hug'){
+   if(f==='pause')idea=['你说了两次要走，也说了下一步想做什么。','视频里你先去吃饭，答应再打回来。分别时你说六点要起，也说想再抱她一下。一次她等到了回电，一次你们抱到了下一趟电梯。','你那两句告别里，都还有一句想靠近她的话。']
+   else if(f==='askMore')idea=['你问过她想不想结束，也说出了自己想停在哪儿。','你问她那四十分钟里是不是一直想挂。轮到你明早要早起时，你说想再抱一下，也说了抱完就走。她攥着你的衣服，陪你等到下一趟电梯。','这一次，「再抱一下」里也有一句说清楚的晚安。']
+   else if(l==='joint')idea=['你提了一起住，也开口说了今晚要回去。','你提出给她留间能关门的小屋。到了她家门口，你也说清了自己今晚想要的两件事。再抱她一下，然后回去睡觉。','你们签下了一起住的房子，也好好说了一次拜拜。']
+   else idea=['你让她知道，想走和想再抱一下可以同时发生。','聊到住处，你提出了'+(l==='apart'?'给自己找一间房，也问她愿不愿意陪你去。':'试住几天，也留一处能回去睡的地方。')+'到了门口，你又把两件事放在一起说。明早要早起，现在还想抱她。','离开以前，你让她知道还有哪一部分舍不得。']
+  }else{
+   const no=['defend','askMore'].includes(f)
+   if(a==='ok'&&b==='hold')idea=['开头你说「好」，到门口你说「我想」。','听见她想续租，你先说要取消看房。她再问一句，你才讲起自己不敢问的原因。到门口，这一次，你把「今晚想留下」说在了她回答之前。'+(no?'她说想自己睡，也想亲你一下。':'她说，她等你问这句话等了一路。'),no?'你把想留下说出了口，也听到了她想道晚安。':'你那句「好」只用了一个字。她却等了一路，才听到那句「我想」。']
+   else if(a==='wish')idea=['有两次，你都先把自己的盼头说给了她听。','开头你说盼了好久，她马上说要搬。到了门口，你说今晚想留下来。'+(no?'这次她说想自己睡。两次你都说了想靠近，听到的回答却不一样。':'这一次，她说自己等你问了一路。'),'你可以说两次想靠近，她可以给两次不同的回答。']
+   else if(l==='apart')idea=['你给自己找了住处，也问她今晚能不能留下。','说到下个月，你请她陪你去看自己的房间。说到今晚，你直接问能不能留下来。'+out[3],'你们分开签了租约。你在电梯里问的，只有这一晚。']
+   else idea=['在门口，你把「想留下」问出了口。','商量住处时，你提了'+(l==='joint'?'有两间房才一起住。':'先试住几天，再决定要不要签长租。')+'到了门口，你又单独问了一次今晚。'+out[3],no?'说出我想，才有机会听见她说今晚想怎么过。':'约好以后的生活，今晚也值得单独问一次。']
+  }
+  return {mirror:one+next,plan,idea}
  }
  function report(s,{literal=false,share=false}={}){
-  if(!Season.keys.every(k=>s[k]))throw Error('Finish all four episodes first')
-  const facts=concise(s),{echo,plans,idea}=findings(s)
+  if(!Season.keys.every(k=>s[k]&&s[k].actor===Season.role))throw Error('Complete four episodes as 阿时')
+  const out=observed(s),{mirror,plan,idea}=findings(s,out)
   const quote=k=>s[k].k==='own'&&share?'（自写原话已隐去）':s[k].t
-  const rows=[
-   {name:'周四 · 听见自己',lines:['阿时　'+quote('open'),'小禾　'+quote('echo')],out:facts[0]},
-   {name:'那四十分钟',lines:[(s.friday.k==='quiet'?'行动　':'小禾　')+quote('friday')],out:facts[1]},
-   {name:'决定住在哪里',lines:['小禾　'+quote('lease')],out:facts[2]},
-   {name:'电梯门前',lines:[(s.door.k==='wait'?'行动　':'小禾　')+quote('door')],out:facts[3]}
-  ]
-  if(!share&&s.lease.note)rows[2].lines.push('补充　'+s.lease.note)
+  const row=(name,lines,i)=>({name,lines,out:out[i]})
+  const rows=[row('周四 · 听见她想续租',['你　'+quote('open'),'你接着说　'+quote('booking')],0),
+   row('那四十分钟',['你　'+quote('friday')],1),row('你提的住房安排',['你　'+quote('lease')],2),
+   row('电梯门前',[(s.door.k==='wait'?'你的动作　':'你　')+quote('door')],3)]
+  if(!share&&s.lease.note)rows[2].lines.push('你补充　'+s.lease.note)
   const own=!!s.verdict&&(!share||s.include)
-  return {title:literal?'这一次，四集里发生的事':idea[0],body:literal?facts[2]+facts[3]:idea[1],
-   quote:literal?'':idea[2],mirror:literal?'':echo,plan:literal?'':plans,
-   close:own&&!literal?closing(s):'',verdict:own?s.verdict.t:'',rows,literal}
+  const prompts={yes:'如果留住其中一个瞬间，你最想留住哪个？',mixed:'哪次你说得最费力？让你觉得幸福的，会不会也是那一次？',no:'如果回到那一晚，你最希望自己哪一句能换个说法？',unsure:'先不急着定。哪一次她的回应，跟你开口前想的差得最远？'}
+  return {title:literal?'这一回，你作为阿时做过的事':idea[0],body:literal?out[2]+out[3]:idea[1],
+   quote:literal?'':idea[2],mirror:literal?'':mirror,plan:literal?'':plan,
+   close:own&&!literal?prompts[s.verdict.k]:'',verdict:own?s.verdict.t:'',rows,literal}
  }
  return {report}
 })()
@@ -866,7 +829,7 @@ function seasonPng(model){
   return y
  }
  text('关系实验室     /     星期天不说拜拜',72,64,34,gold,600)
- text('四集回信',854,64,34,gold,600)
+ text('给阿时的回信',790,64,34,gold,600)
  box(74,148,80,6,gold)
  const heads=[['#ffb05e','#ffddbe'],['#8fc7cf','#d0e9e6']]
  add(()=>heads.forEach(([fur,light],i)=>{
@@ -888,7 +851,7 @@ function seasonPng(model){
   y=flow(model.verdict,y+94,{size:43,bold:650})+17
   if(model.close)y=flow(model.close,y,{size:34,color:dim})+10
  }
- for(const [label,value] of [['换到对面以后',model.mirror],['说过的话，后来怎样了',model.plan]]){
+ for(const [label,value] of [['她接住了哪一句',model.mirror],['说过的话，后来怎样了',model.plan]]){
   if(!value)continue
   text(label,74,y+36,34,warm,700)
   y=flow(value,y+100,{size:39})+10
@@ -924,7 +887,7 @@ const el=(tag,cls,body)=>'<'+tag+' class="'+cls+'">'+body+'</'+tag+'>'
 const btn=(action,caption,cls='go',extra='')=>'<button type="button" class="'+cls+'" data-action="'+action+'" '+extra+'>'+caption+'</button>'
 const more=t=>btn('next','<span>'+t+'</span><i aria-hidden="true">→</i>')
 const sentences=rows=>rows.map(([speaker,t],i)=>speaker?
- '<p class="line '+(speaker==='小禾'?'he':speaker==='阿时'?'shi':'other')+'" style="--delay:'+Math.min(6,i)*.075+'s"><b>'+safe(speaker)+'</b><span>'+safe(t)+'</span></p>':
+ '<p class="line '+(speaker==='小禾'?'he':speaker==='阿时'?'shi':'other')+'" style="--delay:'+Math.min(6,i)*.075+'s"><b>'+safe(speaker===Season.role?'你':speaker)+'</b><span>'+safe(t)+'</span></p>':
  el('p','stageText',safe(t))).join('')
 const words=t=>sentences([['',t]])
 const cue=(t,type='')=>el('h2',type,safe(t))
@@ -934,25 +897,25 @@ const film=scene=>el('div','film',scene==='now'?FIVEART.office('wait'):FIVEART.s
 const note=(who,t)=>el('div','aside','<small>'+who+'</small>'+safe(t))
 const leaseLine='阿时，我想把我这儿再续一年。'
 const episodeTitles=['先说一起住的，是她','你再陪我十分钟嘛','你先别动，再抱会儿','哎，等一下']
-const pages=['start','open','echo','first','past','sweet','night','friday','friResult','sunday','band','hug','rent','lease','deal','saturday','concert','lift','door','ending','report']
+const pages=['start','open','booking','first','past','sweet','night','extra','friday','friResult','sunday','band','hug','rent','lease','deal','saturday','poster','concert','lift','door','ending','report']
 const starts=['start','past','sunday','saturday'].map(k=>pages.indexOf(k))
 const episode=i=>starts.filter(t=>t<=i).length
 const steps=Object.fromEntries(Season.keys.map(k=>[k,pages.indexOf(k)]))
-const questionNames={open:'阿时的第一句',echo:'换到小禾这边',friday:'那四十分钟',lease:'两个人的住处',door:'电梯门前'}
+const questionNames={open:'你的第一句',booking:'你怎么回应她',friday:'那四十分钟',lease:'两个人的住处',door:'电梯门前'}
 const state=()=>({i:0,s:{},mode:'play',read:0,literal:false,rewrite:'',drafts:{},readingY:0})
 let run=state(),modalAction=null,lastTap=-Infinity
 const current=()=>pages[run.i]
-const photo=(close=true)=>el('div','photo '+(close?'zoom':''),el('div','glass',$('#reflection').innerHTML)+'<span>'+(close?'玻璃里的阿时':'演出场馆外　 /　 阿时拍的照片')+'</span>')
+const photo=(close=true)=>el('div','photo '+(close?'zoom':''),el('div','glass',$('#reflection').innerHTML)+'<span>'+(close?'玻璃里的你':'演出场馆外　 /　 你拍的照片')+'</span>')
 const quiet='你的选择只留在本页，刷新或重新开始会清空。'
-const label=k=>['open','echo'].includes(k)?'自己说一句':'自己写一句'
+const label=()=>'自己说一句'
 function choose(k,heading,intro=''){
  const s=run.s,v=run.drafts[k]||{},list=Season.choices(k,s)
  const isLease=k==='lease'
  const choices=list.map(({k:id,t})=>{
-  const action=['quiet','wait'].includes(id)
-  return btn('pick',(action?'<small>动作</small>':'')+safe(t)+'<i>›</i>','pick', 'data-key="'+id+'" aria-pressed="'+(v.chosen===id)+'"')
+  const action=['wait'].includes(id)
+  return btn('pick',(action?'<small>动作</small>':'')+safe(t)+'<i>›</i>','pick', 'data-key="'+id+'" aria-pressed="'+((v.chosen||s[k]?.k)===id)+'"')
  }).join('')
- const custom='<details class="write" '+(v.show?'open':'')+'><summary>'+(isLease?'再补一句自己的话':label(k))+'</summary>'+
+ const custom='<details class="write" '+(v.show?'open':'')+'><summary>'+(isLease?'再补一句自己的话':k==='booking'?'自己说一句，先保留预约':label(k))+'</summary>'+
  '<textarea id="line" rows="2" aria-label="自己写的话" maxlength="140" placeholder="只有本轮看得到，不上传、不进长图。">'+safe(v.text)+'</textarea>'+
  (isLease?'':btn('own','就说这句','go','id="sayOwn"'+(v.text?.trim()?'':' disabled')))+
  '<small>自写内容保留原话，不自动判断意思。</small></details>'
@@ -962,50 +925,40 @@ function choose(k,heading,intro=''){
 function leasePreview(k){
  if(!k)return ''
  const {sent}=Season.facts(run.s)
- const impact={apart:'回复房东续一年'+(sent?'，周六另找单间。':'，取消露台房的预约。'),joint:sent?'再约一套两居室，原来那套已被订走。':'保留周六预约，两人看完再给房东答复。',trial:'申请续一个月，阿时同时问短租。'}[k]
- return note('接下来',impact)+btn('lease','和阿时说，就这么办')
+ const plan={apart:'给自己约一间房'+(sent?'，请小禾陪你去看。':'，放掉原来那套。'),joint:sent?'重新约一套两居室。':'保留周六的预约，先试试那间小屋。',trial:'先问一个月的短租，试住期间两边都要付房租。'}[k]
+ return note('你打算这样做',plan)+btn('lease','跟小禾商量')
 }
-const timeAfter=s=>Season.facts(s).delayed?'周五午休':Season.facts(s).byText?'周四夜里 · 微信':'周四晚上 · 视频'
+const timeAfter=s=>Season.facts(s).delayed?'周四夜里 · 你打回去的这通视频':'周四晚上 · 视频还在继续'
 function play(){
  const s=run.s,d=Season.facts(s),cuts=Cuts
  switch(current()){
- case 'start':return banner(episodeTitles[0],'第一集　 /　 谈了八个月的两个人')+illustration(0)+cue('今晚 · 周四 · 视频刚接通')+sentences(cuts.intro)+more('换我来回　·　先当阿时，再当小禾')+el('small','foot','四集连续体验　·　虚构故事，AI 辅助创作<br>'+quiet)+btn('reader','想先读故事？打开原作','sub')
- case 'open':return cue('今晚 · 你是阿时','now')+film('now')+sentences([['小禾',leaseLine]])+words('上周日送她回家，她抱着你不肯松手。')+note('阿时 · 没说出口','我那天还想，等搬过去，就不用每个礼拜天站在她家门口说拜拜了。')+choose('open','你怎么接这句话？')
- case 'echo':return cue('同一分钟 · 换到小禾这边','now')+film('now')+el('small','stamp','阿时说的，是你刚才那句')+sentences(Season.reaction(s))+choose('echo','这次，你是小禾')
- case 'first':return cue('周四晚上 · 你们接着说')+sentences(Season.first(s,cuts.original))+more('想起上周五，那通没挂的电话')
- case 'past':return banner(episodeTitles[1],'第二集　 /　 回忆')+illustration(1)+cue('六天前 · 上周五睡前','earlier')+sentences(cuts.before)+more('看阿时推门进来')
- case 'sweet':return cue('还是上周五 · 两个人在演下班回家','earlier')+sentences(cuts.door)+more('从被子里探出头')
- case 'night':return cue('上周五 · 还没舍得挂','earlier')+film('grinning')+sentences(cuts.call)+more('听听她为什么又叫住他')
- case 'friday':{
-  const [time,context]=Season.bridge(s)
-  return cue('上周五 · 快挂断的时候','earlier')+sentences(cuts.extra)+cue(time,'back')+words(context)+choose('friday','那四十分钟，想告诉他哪一部分？',el('small','micro','你是小禾。那晚已经过去了，今天你可以重新提起。'))
- }
- case 'friResult':return cue(d.delayed?(d.byText?'周四夜里 · 微信':'周四晚上 · 视频结束前'):timeAfter(s))+sentences(Season.friday(s))+more(d.delayed?'第二天，阿时发来一张截屏':'他还记得礼拜天那次拥抱')
- case 'sunday':{
-  const block=Season.sundayLead(s)
-  return banner(episodeTitles[2],'第三集　 /　 那张露台的照片')+cue(block.time,'back')+sentences(block.lines)+more('回到上周日，看看那批照片')
- }
- case 'band':return cue('上周日 · 乐队排练室','earlier')+illustration(2)+sentences(cuts.band)+more('吃完烤肉，他送她回家')
- case 'hug':return cue('上周日晚上 · 小禾家楼下','earlier')+sentences(cuts.hug)+more(d.delayed?'回到周五，阿时发来那张截屏':'回到周四，接上那句「好呀」')
- case 'rent':{
-  const r=Season.sundayReturn(s)
-  return cue(r.time,'back')+sentences(r.lines)+more('打开房东的消息')
- }
- case 'lease':return cue(timeAfter(s))+el('div','inbox','<small>房东　·　周四发来的消息</small><p>小禾，下个月到期了，还续吗？下周三前告诉我就行。</p>')+
-  note('周六的那套房',d.sent?'第一集阿时已经取消看房，原来那套被订了。':d.draft?'阿时只打了字，还没有发出去。预约还在。':d.agreed?'你们说好一起去看。阿时说来接你。':'看房的时间还留着，租约还没签。')+
-  words('阿时原来的房间，下个月要交给老陶的弟弟。小禾盯着屏幕上的「还续吗」。')+
-  choose('lease','先跟阿时商量，周六怎么办？')
- case 'deal':return cue(timeAfter(s))+sentences(Season.plan(s))+more(d.l==='trial'?'到了周六，阿时拖来一只箱子':'到了周六，去看你们选的地方')
+ case 'start':return banner(episodeTitles[0],'第一集　 /　 你是阿时')+illustration(0)+cue('今晚 · 周四 · 视频刚接通')+sentences(cuts.intro)+more('小禾还在等你回话')+el('small','foot','四集连续体验　·　虚构故事，AI 辅助创作<br>'+quiet)+btn('reader','单独阅读原作','sub')
+ case 'open':return cue('周四晚上 · 单位的消防楼梯','now')+film('now')+sentences([['小禾',leaseLine]])+words('谈了八个月，说好下个月一起住。上周日送她回家，她还抱着你不肯松手。')+note('你没说出口的那句','我那天还想，等搬过去，就不用每个礼拜天站在她家门口说拜拜了。')+choose('open','你怎么接这句话？')
+ case 'booking':return cue('周四晚上 · 单位的消防楼梯')+film('now')+sentences(Season.reaction(s))+choose('booking','她还在等你说下去。')
+ case 'first':return cue('周四晚上 · 还是这通视频')+sentences(Season.first(s))+more('想起上周五，她拉着你演下班那晚')
+ case 'past':return banner(episodeTitles[1],'第二集　 /　 你想起那通视频')+illustration(1)+cue('六天前 · 上周五睡前','earlier')+sentences(cuts.before)+more('推门，假装刚下班回家')
+ case 'sweet':return cue('上周五 · 隔着手机演下班回家','earlier')+sentences(cuts.door)+more('等她从被子里探出头')
+ case 'night':return cue('那晚 · 你打了个哈欠','earlier')+film('grinning')+sentences(cuts.call)+more('你正要挂，她忽然叫住你')
+ case 'extra':return cue('上周五 · 手还没放下','earlier')+sentences(cuts.extra)+note('你记得','那晚一挂电话，我就把打包好的箱子挪到门口了。恨不得第二天一睁眼，就能搬过去。')+more('回到周四，问起那四十分钟')
+ case 'friday':return cue('回到今晚 · 周四，视频还在','back')+sentences([['阿时','可是宝宝，那天是你不让我挂的呀。'],['小禾','是我叫住你的。'],['小禾','你跟我说晚安的时候，脸一下就垮了。我就想，完了，我刚才是不是说重了。'],['小禾','后来我一问你试吃的事儿，你就又笑了。']])+words('饭盒搁在你膝盖上。你掰开了筷子，塑料袋还套在外头。')+choose('friday','她记得的那一晚，和你记得的不太一样。')
+ case 'friResult':return cue('周四晚上 · 楼梯间')+sentences(Season.friday(s))+more(d.delayed?'吃完饭，拨回去':'听她接着说')
+ case 'sunday':return banner(episodeTitles[2],'第三集　 /　 那张露台的照片')+cue(timeAfter(s),'back')+sentences(Season.sundayLead(s))+more('想起上周日，你去接她收工')
+ case 'band':return cue('四天前 · 上周日，排练室门口','earlier')+illustration(2)+sentences(cuts.band)+more('吃完烤肉，送她回家')
+ case 'hug':return cue('上周日晚上 · 小禾家楼下','earlier')+sentences(cuts.hug)+more('回到周四，她还在问你那天的事')
+ case 'rent':return cue('回到今晚 · 周四，电话那头','back')+sentences(Season.sundayReturn(s))+more('她把房东的消息转给你')
+ case 'lease':return cue(timeAfter(s))+el('div','inbox','<small>小禾转发给你的消息　·　房东</small><p>小禾，下个月到期了，还续吗？下周三前告诉我就行。</p>')+
+  words('你的房间，下个月要交给老陶的弟弟。')+
+  note('周六的预约',d.sent?'你已经发了取消消息。中介把时间给了下一家。':d.draft?'那句「周六我们就不去看了」还在草稿里。预约还在。':'中介发来的定位还在。周六可以去看房。')+
+  sentences([['小禾','那你呢？你下个月住哪儿呀？']])+choose('lease','你想怎么跟她商量？')
+ case 'deal':return cue(timeAfter(s))+sentences(Season.plan(s))+more(d.l==='trial'?'周六，带上你的登机箱':'到了周六，一起去看房')
  case 'saturday':{
   const sat=Season.saturday(s)
-  return banner(episodeTitles[3],'第四集　 /　 到了约好的这一天')+cue(sat.time,'back')+sentences(sat.rows)+cue('周三 · 乔乔发来海报')+sentences(cuts.poster)+more('周日 · 去看她名字印在上面的海报')
+  return banner(episodeTitles[3],'第四集　 /　 到了约好的这一天')+cue(sat.time,'back')+sentences(sat.rows)+more('周三，小禾给你发来一张海报')
  }
- case 'concert':{
-  const plans=({apart:'阿时说今天得搬书去新住处，怕赶不上演出。',joint:'下个月搬家。阿时本来说好今天先把家里几箱书送去寄存，可能赶不上。',trial:'阿时要把老陶那儿剩下的几箱书搬去短租房，怕赶不上演出。'})[d.l]
-  return cue('又一个星期天 · 演出场馆外')+illustration(3)+words(plans)+sentences(cuts.concert)+more('演出散场，这次送到家门口')
- }
- case 'lift':return cue('散场后 · 小禾家门口')+sentences(cuts.lift)+btn('zoom',photo(false),'enlarge','aria-label="放大玻璃上的倒影"')+btn('next','<span>放大照片，看看玻璃上的倒影</span><i>＋</i>','go')
- case 'door':return cue('这一晚 · 电梯到了')+photo()+sentences([cuts.photo[0],...Season.threshold(s),cuts.photo[1]])+choose('door','你是小禾。电梯门快合上了。')
+ case 'poster':return cue('周三晚上 · 小禾发来的消息')+sentences(cuts.poster)+words('演出就在这个星期天。你原本要搬书，跟她说怕是赶不上了。')+more('星期天，先把书塞进老陶车里')
+ case 'concert':return cue('又一个星期天 · 演出场馆外')+illustration(3)+sentences(cuts.concert)+more('散场，送她到家门口')
+ case 'lift':return cue('散场后 · 小禾家门口')+sentences(cuts.lift)+btn('zoom',photo(false),'enlarge','aria-label="放大玻璃上的倒影"')+btn('next','<span>指给她看，玻璃上的倒影</span><i>＋</i>','go')
+ case 'door':return cue('这一晚 · 电梯到了')+photo()+sentences(Season.threshold(s))+choose('door','电梯门就要合上了。')
  case 'ending':return cue('星期天 · 最后的几秒')+sentences(Season.ending(s))+el('div','end','星期天不说拜拜　 /　 完')+verdict()+more('拆开我的四集回信')
  case 'report':return reportView()
  }
@@ -1018,18 +971,18 @@ function reportView(){
  const r=Letter.report(run.s,{literal:run.literal})
  const rows=r.rows.map((row,i)=>el('section','evidence','<div class="stamp">0'+(i+1)+'　/　'+row.name+'</div>'+row.lines.map(t=>el('p','original',safe(t))).join('')+el('p','effect',safe(row.out)))).join('')
  const quote=r.quote?el('blockquote','pull',safe(r.quote)):''
- const perspective=r.mirror?el('section','twice','<h3>换到对面以后</h3>'+words(r.mirror)+'<h3>说过的话，后来怎样了</h3>'+words(r.plan)):''
+ const perspective=r.mirror?el('section','twice','<h3>她接住了哪一句</h3>'+words(r.mirror)+'<h3>说过的话，后来怎样了</h3>'+words(r.plan)):''
  const feeling=r.verdict?el('section','personal','<small>你给这次相处的回答</small><p>'+safe(r.verdict)+'</p>'+(r.close?el('p','respond',safe(r.close)):'')+
   '<label><input type="checkbox" id="include" '+(run.s.include?'checked':'')+'> 也把这句放进长图</label>'):''
- return el('section','result','<small>星期天不说拜拜　　 /　　 四集回信</small><h1>'+safe(r.title)+'</h1><p>'+safe(r.body)+'</p>')+
+ return el('section','result','<small>给阿时　 /　 你的四集回信</small><h1>'+safe(r.title)+'</h1><p>'+safe(r.body)+'</p>')+
  quote+feeling+btn('literal',run.literal?'再看这次的对照':'这不像我，只看发生的事','sub')+perspective+
  el('div','rule','四集里，你说过和做过的事')+rows+
- '<details class="revise"><summary>回到开头，试着换一种说法</summary><small>你先替阿时说</small>'+words(run.s.open.t)+'<small>后来你替小禾回</small>'+words(run.s.echo.t)+
+ '<details class="revise"><summary>如果再听到她说想续租</summary><small>你开口时说</small>'+words(run.s.open.t)+'<small>小禾当时回你</small>'+words(Season.reaction(run.s).find(r=>r[0]==='小禾')[1])+
  '<label for="rewrite">保留你原来在意的事。想让对方先听见哪一句？</label><textarea id="rewrite" placeholder="只留在这里，不发给角色。" maxlength="180">'+safe(run.rewrite)+'</textarea><div id="reheard">'+practice()+'</div></details>'+
  btn('png','生成并保存报告长图')+el('small','foot','宽 1080 像素　·　自写原话、补充和改写不进图<br>只记录本轮模拟，不判断你的性格。')+
  '<section id="preview" aria-live="polite"></section>'+btn('timeline','回到某一集，换个选择','light')+btn('restart','从头再来','sub')
 }
-function practice(){return run.rewrite.trim()?note('换到小禾一边，听听这一版',run.rewrite):''}
+function practice(){return run.rewrite.trim()?note('你想重新说的那句话',run.rewrite):''}
 function download(){
  const url=seasonPng(Letter.report(run.s,{literal:run.literal,share:true}))
  const img=new Image(),a=document.createElement('a')
@@ -1053,9 +1006,10 @@ function render(y=0){
  const ep=episode(run.i),page=current(),game=run.mode==='play'
  document.body.className=game?'game '+page:run.mode
  main.dataset.view=game?page:run.mode
+ main.dataset.role=run.mode==='reader'?'reader':Season.role
  const bar=el('span','rail',[1,2,3,4].map(n=>'<u class="'+(n<=ep?'lit':'')+'"></u>').join(''))
  head.innerHTML=game?((run.i?btn('back','‹ 上一步','navbtn'):'<b>星期天不说拜拜</b>')+
-   (run.i?'<div class="track"><span>'+(page==='report'?'四集回信':'第'+'一二三四'[ep-1]+'集')+'</span>'+bar+'</div>':'<span class="mini">四集换位故事</span>')+
+   (run.i?'<div class="track"><span>'+(page==='report'?'四集回信':'第'+'一二三四'[ep-1]+'集 · 你是阿时')+'</span>'+bar+'</div>':'<span class="mini">你是阿时 · 共四集</span>')+
     (run.i?btn('timeline','回看','navbtn'):''))
    :'<b>'+(run.mode==='reader'?'原作阅读':'我的进度')+'</b>'+btn('resume','回到互动','navbtn')
  main.innerHTML=game?play():run.mode==='reader'?reader():ledger()
@@ -1078,6 +1032,7 @@ function prune(key){
 }
 function commit(k,id,t){
  const next=Season.pick(k,run.s,id,t)
+ if(next.actor!==Season.role)throw Error('Invalid player role')
  if(k==='lease'&&run.drafts[k]?.text?.trim())next.note=run.drafts[k].text.trim()
  const change=()=>{
    prune(k);run.s[k]=next;visit(run.i+1)
@@ -1124,7 +1079,7 @@ document.addEventListener('click',event=>{
  const target=event.target.closest('button[data-action]')
  if(!target||target.disabled)return
  const a=target.dataset.action
- if(event.detail&&performance.now()-lastTap<315&&['pick','own'].includes(a)&&['open','echo'].includes(current()))return
+ if(event.detail&&performance.now()-lastTap<315&&['pick','own'].includes(a)&&['open','booking'].includes(current()))return
  handle(a,target.dataset.key)
 })
 document.addEventListener('input',event=>{
